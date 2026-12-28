@@ -69,6 +69,15 @@ cd frontend
 npm run dev
 ```
 
+## Deploy na Vercel
+
+O projeto usa dois serviços Vercel:
+
+- `app`: API FastAPI, publicada em `/api/*`
+- `frontend`: aplicação Vite/React, publicada na raiz do domínio
+
+Execute `vercel dev` na raiz do repositório para iniciar ambos os serviços localmente.
+
 ## Funcionalidades Disponíveis no Dashboard
 
 1. **Visão Geral** — KPIs, integridade da base, uniformidade, soma média, botão de sincronização Caixa, tabela dos últimos concursos.
