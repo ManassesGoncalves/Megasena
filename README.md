@@ -45,6 +45,12 @@ mega-analytics/
 ```powershell
 .\scripts\start_app.ps1
 ```
+
+Ou, dentro da pasta `frontend`:
+```powershell
+npm run dev:all
+```
+
 - **Dashboard:** `http://localhost:5173`
 - **API Docs (Swagger):** `http://127.0.0.1:8000/docs`
 
