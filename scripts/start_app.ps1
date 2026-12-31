@@ -31,7 +31,7 @@ if (-not $ApiReady) {
 }
 
 Write-Host "Iniciando Frontend React + Plotly (http://localhost:5173)..." -ForegroundColor Cyan
-$WebProc = Start-Process -FilePath "cmd.exe" -ArgumentList "/c", "npm run dev" -WorkingDirectory $FrontendDir -PassThru
+$WebProc = Start-Process -FilePath "cmd.exe" -ArgumentList "/c", "npm run dev:frontend" -WorkingDirectory $FrontendDir -PassThru
 
 Write-Host ""
 Write-Host "Mega Analytics ativo!" -ForegroundColor Green

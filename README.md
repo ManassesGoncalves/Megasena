@@ -46,9 +46,14 @@ mega-analytics/
 .\scripts\start_app.ps1
 ```
 
-Ou, dentro da pasta `frontend`:
+Ou, dentro da pasta `frontend`, onde `npm run dev` inicia ambos:
 ```powershell
-npm run dev:all
+npm run dev
+```
+
+Para iniciar somente o frontend (quando a API já estiver em execução):
+```powershell
+npm run dev:frontend
 ```
 
 - **Dashboard:** `http://localhost:5173`

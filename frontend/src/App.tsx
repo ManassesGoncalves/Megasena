@@ -65,7 +65,6 @@ const fmtBRL = (v: number) =>
 const NAV_ITEMS: Array<{ key: TabKey; label: string; icon: typeof BarChart3; virada?: boolean }> = [
   { key: 'overview', label: 'Visão Geral', icon: Activity },
   { key: 'user-games', label: 'Meus Jogos', icon: Upload },
-  { key: 'about', label: 'Sobre', icon: Info },
   { key: 'frequencies', label: 'Frequências & Atrasos', icon: BarChart3 },
   { key: 'distributions', label: 'Padrões & Somas', icon: TrendingUp },
   { key: 'heatmap', label: 'Coocorrência & Clusters', icon: Grid3X3 },
@@ -180,7 +179,7 @@ export default function App() {
         .catch((e) => setError(e instanceof Error ? e.message : 'Erro ao carregar matriz.'));
     }
     if (tab === 'history') {
-      api.history().then(setHistory).catch(() => {});
+      api.history().then(setHistory).catch(() => { });
     }
   }, [tab, cooc]);
 
@@ -344,8 +343,7 @@ export default function App() {
         setImportedGames(parsed);
         localStorage.setItem('mega-analytics-imported-games', JSON.stringify(parsed));
         setImportMessage(
-          `${parsed.length} jogo${parsed.length === 1 ? '' : 's'} importado${parsed.length === 1 ? '' : 's'}${
-            invalid.length > 0 ? `; ${invalid.length} com quantidade/faixa de dezenas inválida` : ''
+          `${parsed.length} jogo${parsed.length === 1 ? '' : 's'} importado${parsed.length === 1 ? '' : 's'}${invalid.length > 0 ? `; ${invalid.length} com quantidade/faixa de dezenas inválida` : ''
           }.`,
         );
       } catch {
@@ -440,6 +438,19 @@ export default function App() {
               <span>{label}</span>
             </button>
           ))}
+        </nav>
+        <nav className="about-nav">
+          <button
+            type="button"
+            className={`nav-btn ${tab === 'about' ? 'active' : ''}`}
+            onClick={() => {
+              setTab('about');
+              setMobileMenuOpen(false);
+            }}
+          >
+            <Info size={16} />
+            <span>Sobre</span>
+          </button>
         </nav>
 
         <div className="sidebar-footer">

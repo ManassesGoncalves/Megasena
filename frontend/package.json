@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:all": "powershell -NoProfile -ExecutionPolicy Bypass -File ../scripts/start_app.ps1",
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ../scripts/start_app.ps1",
+    "dev:frontend": "vite",
+    "dev:all": "npm run dev",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },
