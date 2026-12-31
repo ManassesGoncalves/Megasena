@@ -1,0 +1,4339 @@
+{
+  "validation": {
+    "total_contests": 3099,
+    "first_contest": 1,
+    "last_contest": 3099,
+    "first_date": "1996-03-11",
+    "last_date": "2026-12-15",
+    "missing_contests": [],
+    "anomalies": [],
+    "same_date_contests": {},
+    "contests_with_zero_revenue": 1069,
+    "virada_summary": {
+      "count": 17,
+      "editions": [
+        {
+          "numero": 1140,
+          "virada_year": 2009,
+          "data_apuracao": "2009-12-31",
+          "dezenas": [
+            10,
+            27,
+            40,
+            46,
+            49,
+            58
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 435346884.0,
+          "rev_ratio": 21.56,
+          "ganhadores_sena": 2,
+          "premio_sena": 72450747.46,
+          "reason": "data_31_12,pico_arrecadacao=21.6x,nao_acumulado"
+        },
+        {
+          "numero": 1245,
+          "virada_year": 2010,
+          "data_apuracao": "2010-12-31",
+          "dezenas": [
+            2,
+            10,
+            34,
+            37,
+            43,
+            50
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 472524744.0,
+          "rev_ratio": 13.88,
+          "ganhadores_sena": 4,
+          "premio_sena": 48598800.01,
+          "reason": "data_31_12,pico_arrecadacao=13.9x,nao_acumulado"
+        },
+        {
+          "numero": 1350,
+          "virada_year": 2011,
+          "data_apuracao": "2011-12-31",
+          "dezenas": [
+            3,
+            4,
+            29,
+            36,
+            45,
+            55
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 549326718.0,
+          "rev_ratio": 17.81,
+          "ganhadores_sena": 5,
+          "premio_sena": 35523497.52,
+          "reason": "data_31_12,pico_arrecadacao=17.8x,nao_acumulado"
+        },
+        {
+          "numero": 1455,
+          "virada_year": 2012,
+          "data_apuracao": "2012-12-31",
+          "dezenas": [
+            14,
+            32,
+            33,
+            36,
+            41,
+            52
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 640548924.0,
+          "rev_ratio": 13.05,
+          "ganhadores_sena": 3,
+          "premio_sena": 81594699.72,
+          "reason": "data_31_12,pico_arrecadacao=13.1x,nao_acumulado"
+        },
+        {
+          "numero": 1560,
+          "virada_year": 2013,
+          "data_apuracao": "2013-12-31",
+          "dezenas": [
+            20,
+            30,
+            36,
+            38,
+            47,
+            53
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 758218978.0,
+          "rev_ratio": 14.4,
+          "ganhadores_sena": 4,
+          "premio_sena": 56169465.02,
+          "reason": "data_31_12,pico_arrecadacao=14.4x,nao_acumulado"
+        },
+        {
+          "numero": 1665,
+          "virada_year": 2014,
+          "data_apuracao": "2014-12-31",
+          "dezenas": [
+            1,
+            5,
+            11,
+            16,
+            20,
+            56
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 871318160.0,
+          "rev_ratio": 22.82,
+          "ganhadores_sena": 4,
+          "premio_sena": 65823888.16,
+          "reason": "data_31_12,pico_arrecadacao=22.8x,nao_acumulado"
+        },
+        {
+          "numero": 1775,
+          "virada_year": 2015,
+          "data_apuracao": "2015-12-31",
+          "dezenas": [
+            2,
+            18,
+            31,
+            42,
+            51,
+            56
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 620312112.0,
+          "rev_ratio": 6.64,
+          "ganhadores_sena": 6,
+          "premio_sena": 41088919.05,
+          "reason": "data_31_12,pico_arrecadacao=6.6x,nao_acumulado"
+        },
+        {
+          "numero": 1890,
+          "virada_year": 2016,
+          "data_apuracao": "2016-12-31",
+          "dezenas": [
+            5,
+            11,
+            22,
+            24,
+            51,
+            53
+          ],
+          "indicador_concurso_especial": 1,
+          "valor_arrecadado": 735869326.5,
+          "rev_ratio": 18.41,
+          "ganhadores_sena": 6,
+          "premio_sena": 36824758.22,
+          "reason": "data_31_12,pico_arrecadacao=18.4x,nao_acumulado"
+        },
+        {
+          "numero": 2000,
+          "virada_year": 2017,
+          "data_apuracao": "2017-12-31",
+          "dezenas": [
+            3,
+            6,
+            10,
+            17,
+            34,
+            37
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 890947368.5,
+          "rev_ratio": 19.23,
+          "ganhadores_sena": 17,
+          "premio_sena": 18042279.04,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=19.2x,nao_acumulado"
+        },
+        {
+          "numero": 2110,
+          "virada_year": 2018,
+          "data_apuracao": "2018-12-31",
+          "dezenas": [
+            5,
+            10,
+            12,
+            18,
+            25,
+            33
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 886048366.0,
+          "rev_ratio": 19.1,
+          "ganhadores_sena": 52,
+          "premio_sena": 5818007.36,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=19.1x,nao_acumulado"
+        },
+        {
+          "numero": 2220,
+          "virada_year": 2019,
+          "data_apuracao": "2019-12-31",
+          "dezenas": [
+            3,
+            35,
+            38,
+            40,
+            57,
+            58
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 1028882101.5,
+          "rev_ratio": 25.49,
+          "ganhadores_sena": 4,
+          "premio_sena": 76053459.66,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=25.5x,nao_acumulado"
+        },
+        {
+          "numero": 2330,
+          "virada_year": 2020,
+          "data_apuracao": "2020-12-31",
+          "dezenas": [
+            17,
+            20,
+            22,
+            35,
+            41,
+            42
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 1175719054.5,
+          "rev_ratio": 24.38,
+          "ganhadores_sena": 2,
+          "premio_sena": 162625108.22,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=24.4x,nao_acumulado"
+        },
+        {
+          "numero": 2440,
+          "virada_year": 2021,
+          "data_apuracao": "2021-12-31",
+          "dezenas": [
+            12,
+            15,
+            23,
+            32,
+            33,
+            46
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 1510256529.0,
+          "rev_ratio": 42.51,
+          "ganhadores_sena": 2,
+          "premio_sena": 189062363.74,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=42.5x,nao_acumulado"
+        },
+        {
+          "numero": 2550,
+          "virada_year": 2022,
+          "data_apuracao": "2022-12-31",
+          "dezenas": [
+            4,
+            5,
+            10,
+            34,
+            58,
+            59
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 1958449342.5,
+          "rev_ratio": 17.91,
+          "ganhadores_sena": 5,
+          "premio_sena": 108393993.26,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=17.9x,nao_acumulado"
+        },
+        {
+          "numero": 2670,
+          "virada_year": 2023,
+          "data_apuracao": "2023-12-31",
+          "dezenas": [
+            21,
+            24,
+            33,
+            41,
+            48,
+            56
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 2426252750.0,
+          "rev_ratio": 67.81,
+          "ganhadores_sena": 5,
+          "premio_sena": 117778204.25,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=67.8x,nao_acumulado"
+        },
+        {
+          "numero": 2810,
+          "virada_year": 2024,
+          "data_apuracao": "2024-12-31",
+          "dezenas": [
+            1,
+            17,
+            19,
+            29,
+            50,
+            57
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 2490296805.0,
+          "rev_ratio": 68.38,
+          "ganhadores_sena": 8,
+          "premio_sena": 79435770.67,
+          "reason": "indicador_concurso_especial=2,data_31_12,pico_arrecadacao=68.4x,nao_acumulado"
+        },
+        {
+          "numero": 2955,
+          "virada_year": 2025,
+          "data_apuracao": "2026-01-01",
+          "dezenas": [
+            9,
+            13,
+            21,
+            32,
+            33,
+            59
+          ],
+          "indicador_concurso_especial": 2,
+          "valor_arrecadado": 3052431720.0,
+          "rev_ratio": 58.37,
+          "ganhadores_sena": 6,
+          "premio_sena": 181892881.09,
+          "reason": "indicador_concurso_especial=2,data_01_01_edicao_anterior,pico_arrecadacao=58.4x,nao_acumulado"
+        }
+      ],
+      "missing_years": [],
+      "duplicate_years": {},
+      "borderline_or_heuristic": [
+        {
+          "numero": 1140,
+          "data_apuracao": "2009-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 435346884.0,
+          "rev_ratio": 21.56,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=21.6x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1245,
+          "data_apuracao": "2010-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 472524744.0,
+          "rev_ratio": 13.88,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=13.9x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1350,
+          "data_apuracao": "2011-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 549326718.0,
+          "rev_ratio": 17.81,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=17.8x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1455,
+          "data_apuracao": "2012-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 640548924.0,
+          "rev_ratio": 13.05,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=13.1x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1560,
+          "data_apuracao": "2013-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 758218978.0,
+          "rev_ratio": 14.4,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=14.4x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1665,
+          "data_apuracao": "2014-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 871318160.0,
+          "rev_ratio": 22.82,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=22.8x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1775,
+          "data_apuracao": "2015-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 620312112.0,
+          "rev_ratio": 6.64,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=6.6x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 1890,
+          "data_apuracao": "2016-12-31",
+          "indicador": 1,
+          "acumulado": false,
+          "valor_arrecadado": 735869326.5,
+          "rev_ratio": 18.41,
+          "note": "classificada_sem_flag_2_via_data_e_arrecadacao",
+          "reasons": [
+            "data_31_12",
+            "pico_arrecadacao=18.4x",
+            "nao_acumulado"
+          ]
+        },
+        {
+          "numero": 3010,
+          "data_apuracao": "2026-05-24",
+          "indicador": 2,
+          "acumulado": false,
+          "valor_arrecadado": 534701982.0,
+          "rev_ratio": 9.89,
+          "note": "concurso_especial_nao_virada_fora_de_31_12_ou_01_01",
+          "reasons": [
+            "indicador_concurso_especial=2",
+            "fora_janela_virada"
+          ]
+        }
+      ]
+    },
+    "is_valid": true
+  },
+  "statistics": {
+    "metadata": {
+      "total_concursos": 3099,
+      "total_regulares": 3082,
+      "total_mega_da_virada": 17,
+      "primeiro_concurso": 1,
+      "ultimo_concurso": 3099,
+      "primeira_data": "1996-03-11",
+      "ultima_data": "2026-12-15",
+      "combinacoes_possiveis": 50063860,
+      "probabilidade_aposta_simples": "1 em 50.063.860"
+    },
+    "frequencies": {
+      "n_concursos": 3099,
+      "total_bolas_sorteadas": 18594,
+      "uniformity_test": {
+        "expected_per_ball": 309.9,
+        "naive_chi2": 85.6902,
+        "adjusted_chi2": 93.6245,
+        "correction_factor": 1.092593,
+        "df": 59,
+        "p_value": 0.002754,
+        "is_uniform_at_05": false
+      },
+      "top_10": [
+        {
+          "dezena": 10,
+          "frequencia": 365,
+          "frequencia_relativa": 0.11778,
+          "percentual_concursos": 11.778,
+          "esperado": 309.9,
+          "desvio": 55.1,
+          "z_score": 3.299,
+          "ic95_inf_pct": 10.69,
+          "ic95_sup_pct": 12.961,
+          "ultimos_50": 9,
+          "ultimos_100": 12,
+          "ultimos_200": 25,
+          "ultimos_500": 63
+        },
+        {
+          "dezena": 53,
+          "frequencia": 352,
+          "frequencia_relativa": 0.113585,
+          "percentual_concursos": 11.359,
+          "esperado": 309.9,
+          "desvio": 42.1,
+          "z_score": 2.521,
+          "ic95_inf_pct": 10.289,
+          "ic95_sup_pct": 12.524,
+          "ultimos_50": 5,
+          "ultimos_100": 10,
+          "ultimos_200": 21,
+          "ultimos_500": 51
+        },
+        {
+          "dezena": 5,
+          "frequencia": 337,
+          "frequencia_relativa": 0.108745,
+          "percentual_concursos": 10.874,
+          "esperado": 309.9,
+          "desvio": 27.1,
+          "z_score": 1.623,
+          "ic95_inf_pct": 9.826,
+          "ic95_sup_pct": 12.019,
+          "ultimos_50": 5,
+          "ultimos_100": 13,
+          "ultimos_200": 18,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 37,
+          "frequencia": 336,
+          "frequencia_relativa": 0.108422,
+          "percentual_concursos": 10.842,
+          "esperado": 309.9,
+          "desvio": 26.1,
+          "z_score": 1.563,
+          "ic95_inf_pct": 9.796,
+          "ic95_sup_pct": 11.986,
+          "ultimos_50": 7,
+          "ultimos_100": 10,
+          "ultimos_200": 25,
+          "ultimos_500": 54
+        },
+        {
+          "dezena": 27,
+          "frequencia": 334,
+          "frequencia_relativa": 0.107777,
+          "percentual_concursos": 10.778,
+          "esperado": 309.9,
+          "desvio": 24.1,
+          "z_score": 1.443,
+          "ic95_inf_pct": 9.734,
+          "ic95_sup_pct": 11.918,
+          "ultimos_50": 6,
+          "ultimos_100": 15,
+          "ultimos_200": 30,
+          "ultimos_500": 65
+        },
+        {
+          "dezena": 33,
+          "frequencia": 333,
+          "frequencia_relativa": 0.107454,
+          "percentual_concursos": 10.745,
+          "esperado": 309.9,
+          "desvio": 23.1,
+          "z_score": 1.383,
+          "ic95_inf_pct": 9.703,
+          "ic95_sup_pct": 11.885,
+          "ultimos_50": 6,
+          "ultimos_100": 13,
+          "ultimos_200": 24,
+          "ultimos_500": 52
+        },
+        {
+          "dezena": 30,
+          "frequencia": 332,
+          "frequencia_relativa": 0.107131,
+          "percentual_concursos": 10.713,
+          "esperado": 309.9,
+          "desvio": 22.1,
+          "z_score": 1.323,
+          "ic95_inf_pct": 9.672,
+          "ic95_sup_pct": 11.851,
+          "ultimos_50": 8,
+          "ultimos_100": 17,
+          "ultimos_200": 27,
+          "ultimos_500": 56
+        },
+        {
+          "dezena": 17,
+          "frequencia": 331,
+          "frequencia_relativa": 0.106809,
+          "percentual_concursos": 10.681,
+          "esperado": 309.9,
+          "desvio": 21.1,
+          "z_score": 1.263,
+          "ic95_inf_pct": 9.642,
+          "ic95_sup_pct": 11.817,
+          "ultimos_50": 7,
+          "ultimos_100": 15,
+          "ultimos_200": 25,
+          "ultimos_500": 58
+        },
+        {
+          "dezena": 38,
+          "frequencia": 331,
+          "frequencia_relativa": 0.106809,
+          "percentual_concursos": 10.681,
+          "esperado": 309.9,
+          "desvio": 21.1,
+          "z_score": 1.263,
+          "ic95_inf_pct": 9.642,
+          "ic95_sup_pct": 11.817,
+          "ultimos_50": 8,
+          "ultimos_100": 10,
+          "ultimos_200": 22,
+          "ultimos_500": 56
+        },
+        {
+          "dezena": 43,
+          "frequencia": 329,
+          "frequencia_relativa": 0.106163,
+          "percentual_concursos": 10.616,
+          "esperado": 309.9,
+          "desvio": 19.1,
+          "z_score": 1.144,
+          "ic95_inf_pct": 9.58,
+          "ic95_sup_pct": 11.75,
+          "ultimos_50": 8,
+          "ultimos_100": 15,
+          "ultimos_200": 22,
+          "ultimos_500": 58
+        }
+      ],
+      "bottom_10": [
+        {
+          "dezena": 26,
+          "frequencia": 250,
+          "frequencia_relativa": 0.080671,
+          "percentual_concursos": 8.067,
+          "esperado": 309.9,
+          "desvio": -59.9,
+          "z_score": -3.587,
+          "ic95_inf_pct": 7.159,
+          "ic95_sup_pct": 9.079,
+          "ultimos_50": 0,
+          "ultimos_100": 3,
+          "ultimos_200": 12,
+          "ultimos_500": 33
+        },
+        {
+          "dezena": 21,
+          "frequencia": 262,
+          "frequencia_relativa": 0.084543,
+          "percentual_concursos": 8.454,
+          "esperado": 309.9,
+          "desvio": -47.9,
+          "z_score": -2.868,
+          "ic95_inf_pct": 7.526,
+          "ic95_sup_pct": 9.486,
+          "ultimos_50": 4,
+          "ultimos_100": 11,
+          "ultimos_200": 21,
+          "ultimos_500": 42
+        },
+        {
+          "dezena": 55,
+          "frequencia": 265,
+          "frequencia_relativa": 0.085511,
+          "percentual_concursos": 8.551,
+          "esperado": 309.9,
+          "desvio": -44.9,
+          "z_score": -2.689,
+          "ic95_inf_pct": 7.617,
+          "ic95_sup_pct": 9.588,
+          "ultimos_50": 3,
+          "ultimos_100": 8,
+          "ultimos_200": 15,
+          "ultimos_500": 44
+        },
+        {
+          "dezena": 15,
+          "frequencia": 276,
+          "frequencia_relativa": 0.089061,
+          "percentual_concursos": 8.906,
+          "esperado": 309.9,
+          "desvio": -33.9,
+          "z_score": -2.03,
+          "ic95_inf_pct": 7.953,
+          "ic95_sup_pct": 9.96,
+          "ultimos_50": 2,
+          "ultimos_100": 4,
+          "ultimos_200": 18,
+          "ultimos_500": 48
+        },
+        {
+          "dezena": 22,
+          "frequencia": 281,
+          "frequencia_relativa": 0.090674,
+          "percentual_concursos": 9.067,
+          "esperado": 309.9,
+          "desvio": -28.9,
+          "z_score": -1.73,
+          "ic95_inf_pct": 8.107,
+          "ic95_sup_pct": 10.13,
+          "ultimos_50": 6,
+          "ultimos_100": 14,
+          "ultimos_200": 22,
+          "ultimos_500": 47
+        },
+        {
+          "dezena": 3,
+          "frequencia": 285,
+          "frequencia_relativa": 0.091965,
+          "percentual_concursos": 9.197,
+          "esperado": 309.9,
+          "desvio": -24.9,
+          "z_score": -1.491,
+          "ic95_inf_pct": 8.229,
+          "ic95_sup_pct": 10.265,
+          "ultimos_50": 3,
+          "ultimos_100": 6,
+          "ultimos_200": 17,
+          "ultimos_500": 43
+        },
+        {
+          "dezena": 12,
+          "frequencia": 286,
+          "frequencia_relativa": 0.092288,
+          "percentual_concursos": 9.229,
+          "esperado": 309.9,
+          "desvio": -23.9,
+          "z_score": -1.431,
+          "ic95_inf_pct": 8.26,
+          "ic95_sup_pct": 10.299,
+          "ultimos_50": 3,
+          "ultimos_100": 6,
+          "ultimos_200": 12,
+          "ultimos_500": 33
+        },
+        {
+          "dezena": 31,
+          "frequencia": 287,
+          "frequencia_relativa": 0.092611,
+          "percentual_concursos": 9.261,
+          "esperado": 309.9,
+          "desvio": -22.9,
+          "z_score": -1.371,
+          "ic95_inf_pct": 8.29,
+          "ic95_sup_pct": 10.333,
+          "ultimos_50": 3,
+          "ultimos_100": 8,
+          "ultimos_200": 18,
+          "ultimos_500": 45
+        },
+        {
+          "dezena": 7,
+          "frequencia": 289,
+          "frequencia_relativa": 0.093256,
+          "percentual_concursos": 9.326,
+          "esperado": 309.9,
+          "desvio": -20.9,
+          "z_score": -1.251,
+          "ic95_inf_pct": 8.352,
+          "ic95_sup_pct": 10.4,
+          "ultimos_50": 4,
+          "ultimos_100": 8,
+          "ultimos_200": 18,
+          "ultimos_500": 46
+        },
+        {
+          "dezena": 48,
+          "frequencia": 290,
+          "frequencia_relativa": 0.093579,
+          "percentual_concursos": 9.358,
+          "esperado": 309.9,
+          "desvio": -19.9,
+          "z_score": -1.192,
+          "ic95_inf_pct": 8.382,
+          "ic95_sup_pct": 10.434,
+          "ultimos_50": 8,
+          "ultimos_100": 13,
+          "ultimos_200": 21,
+          "ultimos_500": 50
+        }
+      ],
+      "all_balls": [
+        {
+          "dezena": 1,
+          "frequencia": 302,
+          "frequencia_relativa": 0.097451,
+          "percentual_concursos": 9.745,
+          "esperado": 309.9,
+          "desvio": -7.9,
+          "z_score": -0.473,
+          "ic95_inf_pct": 8.75,
+          "ic95_sup_pct": 10.84,
+          "ultimos_50": 5,
+          "ultimos_100": 8,
+          "ultimos_200": 19,
+          "ultimos_500": 50
+        },
+        {
+          "dezena": 2,
+          "frequencia": 309,
+          "frequencia_relativa": 0.09971,
+          "percentual_concursos": 9.971,
+          "esperado": 309.9,
+          "desvio": -0.9,
+          "z_score": -0.054,
+          "ic95_inf_pct": 8.965,
+          "ic95_sup_pct": 11.076,
+          "ultimos_50": 5,
+          "ultimos_100": 12,
+          "ultimos_200": 17,
+          "ultimos_500": 46
+        },
+        {
+          "dezena": 3,
+          "frequencia": 285,
+          "frequencia_relativa": 0.091965,
+          "percentual_concursos": 9.197,
+          "esperado": 309.9,
+          "desvio": -24.9,
+          "z_score": -1.491,
+          "ic95_inf_pct": 8.229,
+          "ic95_sup_pct": 10.265,
+          "ultimos_50": 3,
+          "ultimos_100": 6,
+          "ultimos_200": 17,
+          "ultimos_500": 43
+        },
+        {
+          "dezena": 4,
+          "frequencia": 328,
+          "frequencia_relativa": 0.105841,
+          "percentual_concursos": 10.584,
+          "esperado": 309.9,
+          "desvio": 18.1,
+          "z_score": 1.084,
+          "ic95_inf_pct": 9.549,
+          "ic95_sup_pct": 11.716,
+          "ultimos_50": 7,
+          "ultimos_100": 12,
+          "ultimos_200": 24,
+          "ultimos_500": 52
+        },
+        {
+          "dezena": 5,
+          "frequencia": 337,
+          "frequencia_relativa": 0.108745,
+          "percentual_concursos": 10.874,
+          "esperado": 309.9,
+          "desvio": 27.1,
+          "z_score": 1.623,
+          "ic95_inf_pct": 9.826,
+          "ic95_sup_pct": 12.019,
+          "ultimos_50": 5,
+          "ultimos_100": 13,
+          "ultimos_200": 18,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 6,
+          "frequencia": 317,
+          "frequencia_relativa": 0.102291,
+          "percentual_concursos": 10.229,
+          "esperado": 309.9,
+          "desvio": 7.1,
+          "z_score": 0.425,
+          "ic95_inf_pct": 9.211,
+          "ic95_sup_pct": 11.346,
+          "ultimos_50": 6,
+          "ultimos_100": 14,
+          "ultimos_200": 26,
+          "ultimos_500": 59
+        },
+        {
+          "dezena": 7,
+          "frequencia": 289,
+          "frequencia_relativa": 0.093256,
+          "percentual_concursos": 9.326,
+          "esperado": 309.9,
+          "desvio": -20.9,
+          "z_score": -1.251,
+          "ic95_inf_pct": 8.352,
+          "ic95_sup_pct": 10.4,
+          "ultimos_50": 4,
+          "ultimos_100": 8,
+          "ultimos_200": 18,
+          "ultimos_500": 46
+        },
+        {
+          "dezena": 8,
+          "frequencia": 304,
+          "frequencia_relativa": 0.098096,
+          "percentual_concursos": 9.81,
+          "esperado": 309.9,
+          "desvio": -5.9,
+          "z_score": -0.353,
+          "ic95_inf_pct": 8.812,
+          "ic95_sup_pct": 10.907,
+          "ultimos_50": 3,
+          "ultimos_100": 8,
+          "ultimos_200": 19,
+          "ultimos_500": 42
+        },
+        {
+          "dezena": 9,
+          "frequencia": 298,
+          "frequencia_relativa": 0.09616,
+          "percentual_concursos": 9.616,
+          "esperado": 309.9,
+          "desvio": -11.9,
+          "z_score": -0.713,
+          "ic95_inf_pct": 8.627,
+          "ic95_sup_pct": 10.705,
+          "ultimos_50": 6,
+          "ultimos_100": 8,
+          "ultimos_200": 25,
+          "ultimos_500": 55
+        },
+        {
+          "dezena": 10,
+          "frequencia": 365,
+          "frequencia_relativa": 0.11778,
+          "percentual_concursos": 11.778,
+          "esperado": 309.9,
+          "desvio": 55.1,
+          "z_score": 3.299,
+          "ic95_inf_pct": 10.69,
+          "ic95_sup_pct": 12.961,
+          "ultimos_50": 9,
+          "ultimos_100": 12,
+          "ultimos_200": 25,
+          "ultimos_500": 63
+        },
+        {
+          "dezena": 11,
+          "frequencia": 326,
+          "frequencia_relativa": 0.105195,
+          "percentual_concursos": 10.52,
+          "esperado": 309.9,
+          "desvio": 16.1,
+          "z_score": 0.964,
+          "ic95_inf_pct": 9.488,
+          "ic95_sup_pct": 11.649,
+          "ultimos_50": 5,
+          "ultimos_100": 13,
+          "ultimos_200": 22,
+          "ultimos_500": 60
+        },
+        {
+          "dezena": 12,
+          "frequencia": 286,
+          "frequencia_relativa": 0.092288,
+          "percentual_concursos": 9.229,
+          "esperado": 309.9,
+          "desvio": -23.9,
+          "z_score": -1.431,
+          "ic95_inf_pct": 8.26,
+          "ic95_sup_pct": 10.299,
+          "ultimos_50": 3,
+          "ultimos_100": 6,
+          "ultimos_200": 12,
+          "ultimos_500": 33
+        },
+        {
+          "dezena": 13,
+          "frequencia": 316,
+          "frequencia_relativa": 0.101968,
+          "percentual_concursos": 10.197,
+          "esperado": 309.9,
+          "desvio": 6.1,
+          "z_score": 0.365,
+          "ic95_inf_pct": 9.18,
+          "ic95_sup_pct": 11.312,
+          "ultimos_50": 4,
+          "ultimos_100": 7,
+          "ultimos_200": 17,
+          "ultimos_500": 53
+        },
+        {
+          "dezena": 14,
+          "frequencia": 307,
+          "frequencia_relativa": 0.099064,
+          "percentual_concursos": 9.906,
+          "esperado": 309.9,
+          "desvio": -2.9,
+          "z_score": -0.174,
+          "ic95_inf_pct": 8.904,
+          "ic95_sup_pct": 11.008,
+          "ultimos_50": 8,
+          "ultimos_100": 13,
+          "ultimos_200": 26,
+          "ultimos_500": 58
+        },
+        {
+          "dezena": 15,
+          "frequencia": 276,
+          "frequencia_relativa": 0.089061,
+          "percentual_concursos": 8.906,
+          "esperado": 309.9,
+          "desvio": -33.9,
+          "z_score": -2.03,
+          "ic95_inf_pct": 7.953,
+          "ic95_sup_pct": 9.96,
+          "ultimos_50": 2,
+          "ultimos_100": 4,
+          "ultimos_200": 18,
+          "ultimos_500": 48
+        },
+        {
+          "dezena": 16,
+          "frequencia": 322,
+          "frequencia_relativa": 0.103904,
+          "percentual_concursos": 10.39,
+          "esperado": 309.9,
+          "desvio": 12.1,
+          "z_score": 0.725,
+          "ic95_inf_pct": 9.365,
+          "ic95_sup_pct": 11.514,
+          "ultimos_50": 6,
+          "ultimos_100": 14,
+          "ultimos_200": 20,
+          "ultimos_500": 55
+        },
+        {
+          "dezena": 17,
+          "frequencia": 331,
+          "frequencia_relativa": 0.106809,
+          "percentual_concursos": 10.681,
+          "esperado": 309.9,
+          "desvio": 21.1,
+          "z_score": 1.263,
+          "ic95_inf_pct": 9.642,
+          "ic95_sup_pct": 11.817,
+          "ultimos_50": 7,
+          "ultimos_100": 15,
+          "ultimos_200": 25,
+          "ultimos_500": 58
+        },
+        {
+          "dezena": 18,
+          "frequencia": 295,
+          "frequencia_relativa": 0.095192,
+          "percentual_concursos": 9.519,
+          "esperado": 309.9,
+          "desvio": -14.9,
+          "z_score": -0.892,
+          "ic95_inf_pct": 8.535,
+          "ic95_sup_pct": 10.603,
+          "ultimos_50": 4,
+          "ultimos_100": 8,
+          "ultimos_200": 19,
+          "ultimos_500": 42
+        },
+        {
+          "dezena": 19,
+          "frequencia": 298,
+          "frequencia_relativa": 0.09616,
+          "percentual_concursos": 9.616,
+          "esperado": 309.9,
+          "desvio": -11.9,
+          "z_score": -0.713,
+          "ic95_inf_pct": 8.627,
+          "ic95_sup_pct": 10.705,
+          "ultimos_50": 3,
+          "ultimos_100": 7,
+          "ultimos_200": 15,
+          "ultimos_500": 51
+        },
+        {
+          "dezena": 20,
+          "frequencia": 300,
+          "frequencia_relativa": 0.096805,
+          "percentual_concursos": 9.681,
+          "esperado": 309.9,
+          "desvio": -9.9,
+          "z_score": -0.593,
+          "ic95_inf_pct": 8.689,
+          "ic95_sup_pct": 10.772,
+          "ultimos_50": 5,
+          "ultimos_100": 7,
+          "ultimos_200": 16,
+          "ultimos_500": 48
+        },
+        {
+          "dezena": 21,
+          "frequencia": 262,
+          "frequencia_relativa": 0.084543,
+          "percentual_concursos": 8.454,
+          "esperado": 309.9,
+          "desvio": -47.9,
+          "z_score": -2.868,
+          "ic95_inf_pct": 7.526,
+          "ic95_sup_pct": 9.486,
+          "ultimos_50": 4,
+          "ultimos_100": 11,
+          "ultimos_200": 21,
+          "ultimos_500": 42
+        },
+        {
+          "dezena": 22,
+          "frequencia": 281,
+          "frequencia_relativa": 0.090674,
+          "percentual_concursos": 9.067,
+          "esperado": 309.9,
+          "desvio": -28.9,
+          "z_score": -1.73,
+          "ic95_inf_pct": 8.107,
+          "ic95_sup_pct": 10.13,
+          "ultimos_50": 6,
+          "ultimos_100": 14,
+          "ultimos_200": 22,
+          "ultimos_500": 47
+        },
+        {
+          "dezena": 23,
+          "frequencia": 326,
+          "frequencia_relativa": 0.105195,
+          "percentual_concursos": 10.52,
+          "esperado": 309.9,
+          "desvio": 16.1,
+          "z_score": 0.964,
+          "ic95_inf_pct": 9.488,
+          "ic95_sup_pct": 11.649,
+          "ultimos_50": 6,
+          "ultimos_100": 12,
+          "ultimos_200": 23,
+          "ultimos_500": 47
+        },
+        {
+          "dezena": 24,
+          "frequencia": 310,
+          "frequencia_relativa": 0.100032,
+          "percentual_concursos": 10.003,
+          "esperado": 309.9,
+          "desvio": 0.1,
+          "z_score": 0.006,
+          "ic95_inf_pct": 8.996,
+          "ic95_sup_pct": 11.11,
+          "ultimos_50": 4,
+          "ultimos_100": 11,
+          "ultimos_200": 19,
+          "ultimos_500": 47
+        },
+        {
+          "dezena": 25,
+          "frequencia": 306,
+          "frequencia_relativa": 0.098742,
+          "percentual_concursos": 9.874,
+          "esperado": 309.9,
+          "desvio": -3.9,
+          "z_score": -0.234,
+          "ic95_inf_pct": 8.873,
+          "ic95_sup_pct": 10.975,
+          "ultimos_50": 8,
+          "ultimos_100": 12,
+          "ultimos_200": 16,
+          "ultimos_500": 53
+        },
+        {
+          "dezena": 26,
+          "frequencia": 250,
+          "frequencia_relativa": 0.080671,
+          "percentual_concursos": 8.067,
+          "esperado": 309.9,
+          "desvio": -59.9,
+          "z_score": -3.587,
+          "ic95_inf_pct": 7.159,
+          "ic95_sup_pct": 9.079,
+          "ultimos_50": 0,
+          "ultimos_100": 3,
+          "ultimos_200": 12,
+          "ultimos_500": 33
+        },
+        {
+          "dezena": 27,
+          "frequencia": 334,
+          "frequencia_relativa": 0.107777,
+          "percentual_concursos": 10.778,
+          "esperado": 309.9,
+          "desvio": 24.1,
+          "z_score": 1.443,
+          "ic95_inf_pct": 9.734,
+          "ic95_sup_pct": 11.918,
+          "ultimos_50": 6,
+          "ultimos_100": 15,
+          "ultimos_200": 30,
+          "ultimos_500": 65
+        },
+        {
+          "dezena": 28,
+          "frequencia": 323,
+          "frequencia_relativa": 0.104227,
+          "percentual_concursos": 10.423,
+          "esperado": 309.9,
+          "desvio": 13.1,
+          "z_score": 0.784,
+          "ic95_inf_pct": 9.395,
+          "ic95_sup_pct": 11.548,
+          "ultimos_50": 10,
+          "ultimos_100": 13,
+          "ultimos_200": 24,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 29,
+          "frequencia": 306,
+          "frequencia_relativa": 0.098742,
+          "percentual_concursos": 9.874,
+          "esperado": 309.9,
+          "desvio": -3.9,
+          "z_score": -0.234,
+          "ic95_inf_pct": 8.873,
+          "ic95_sup_pct": 10.975,
+          "ultimos_50": 6,
+          "ultimos_100": 9,
+          "ultimos_200": 16,
+          "ultimos_500": 38
+        },
+        {
+          "dezena": 30,
+          "frequencia": 332,
+          "frequencia_relativa": 0.107131,
+          "percentual_concursos": 10.713,
+          "esperado": 309.9,
+          "desvio": 22.1,
+          "z_score": 1.323,
+          "ic95_inf_pct": 9.672,
+          "ic95_sup_pct": 11.851,
+          "ultimos_50": 8,
+          "ultimos_100": 17,
+          "ultimos_200": 27,
+          "ultimos_500": 56
+        },
+        {
+          "dezena": 31,
+          "frequencia": 287,
+          "frequencia_relativa": 0.092611,
+          "percentual_concursos": 9.261,
+          "esperado": 309.9,
+          "desvio": -22.9,
+          "z_score": -1.371,
+          "ic95_inf_pct": 8.29,
+          "ic95_sup_pct": 10.333,
+          "ultimos_50": 3,
+          "ultimos_100": 8,
+          "ultimos_200": 18,
+          "ultimos_500": 45
+        },
+        {
+          "dezena": 32,
+          "frequencia": 327,
+          "frequencia_relativa": 0.105518,
+          "percentual_concursos": 10.552,
+          "esperado": 309.9,
+          "desvio": 17.1,
+          "z_score": 1.024,
+          "ic95_inf_pct": 9.519,
+          "ic95_sup_pct": 11.683,
+          "ultimos_50": 2,
+          "ultimos_100": 7,
+          "ultimos_200": 19,
+          "ultimos_500": 54
+        },
+        {
+          "dezena": 33,
+          "frequencia": 333,
+          "frequencia_relativa": 0.107454,
+          "percentual_concursos": 10.745,
+          "esperado": 309.9,
+          "desvio": 23.1,
+          "z_score": 1.383,
+          "ic95_inf_pct": 9.703,
+          "ic95_sup_pct": 11.885,
+          "ultimos_50": 6,
+          "ultimos_100": 13,
+          "ultimos_200": 24,
+          "ultimos_500": 52
+        },
+        {
+          "dezena": 34,
+          "frequencia": 326,
+          "frequencia_relativa": 0.105195,
+          "percentual_concursos": 10.52,
+          "esperado": 309.9,
+          "desvio": 16.1,
+          "z_score": 0.964,
+          "ic95_inf_pct": 9.488,
+          "ic95_sup_pct": 11.649,
+          "ultimos_50": 3,
+          "ultimos_100": 5,
+          "ultimos_200": 11,
+          "ultimos_500": 48
+        },
+        {
+          "dezena": 35,
+          "frequencia": 327,
+          "frequencia_relativa": 0.105518,
+          "percentual_concursos": 10.552,
+          "esperado": 309.9,
+          "desvio": 17.1,
+          "z_score": 1.024,
+          "ic95_inf_pct": 9.519,
+          "ic95_sup_pct": 11.683,
+          "ultimos_50": 6,
+          "ultimos_100": 12,
+          "ultimos_200": 23,
+          "ultimos_500": 53
+        },
+        {
+          "dezena": 36,
+          "frequencia": 317,
+          "frequencia_relativa": 0.102291,
+          "percentual_concursos": 10.229,
+          "esperado": 309.9,
+          "desvio": 7.1,
+          "z_score": 0.425,
+          "ic95_inf_pct": 9.211,
+          "ic95_sup_pct": 11.346,
+          "ultimos_50": 8,
+          "ultimos_100": 13,
+          "ultimos_200": 24,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 37,
+          "frequencia": 336,
+          "frequencia_relativa": 0.108422,
+          "percentual_concursos": 10.842,
+          "esperado": 309.9,
+          "desvio": 26.1,
+          "z_score": 1.563,
+          "ic95_inf_pct": 9.796,
+          "ic95_sup_pct": 11.986,
+          "ultimos_50": 7,
+          "ultimos_100": 10,
+          "ultimos_200": 25,
+          "ultimos_500": 54
+        },
+        {
+          "dezena": 38,
+          "frequencia": 331,
+          "frequencia_relativa": 0.106809,
+          "percentual_concursos": 10.681,
+          "esperado": 309.9,
+          "desvio": 21.1,
+          "z_score": 1.263,
+          "ic95_inf_pct": 9.642,
+          "ic95_sup_pct": 11.817,
+          "ultimos_50": 8,
+          "ultimos_100": 10,
+          "ultimos_200": 22,
+          "ultimos_500": 56
+        },
+        {
+          "dezena": 39,
+          "frequencia": 299,
+          "frequencia_relativa": 0.096483,
+          "percentual_concursos": 9.648,
+          "esperado": 309.9,
+          "desvio": -10.9,
+          "z_score": -0.653,
+          "ic95_inf_pct": 8.658,
+          "ic95_sup_pct": 10.738,
+          "ultimos_50": 7,
+          "ultimos_100": 13,
+          "ultimos_200": 21,
+          "ultimos_500": 50
+        },
+        {
+          "dezena": 40,
+          "frequencia": 296,
+          "frequencia_relativa": 0.095515,
+          "percentual_concursos": 9.551,
+          "esperado": 309.9,
+          "desvio": -13.9,
+          "z_score": -0.832,
+          "ic95_inf_pct": 8.566,
+          "ic95_sup_pct": 10.637,
+          "ultimos_50": 7,
+          "ultimos_100": 13,
+          "ultimos_200": 24,
+          "ultimos_500": 53
+        },
+        {
+          "dezena": 41,
+          "frequencia": 316,
+          "frequencia_relativa": 0.101968,
+          "percentual_concursos": 10.197,
+          "esperado": 309.9,
+          "desvio": 6.1,
+          "z_score": 0.365,
+          "ic95_inf_pct": 9.18,
+          "ic95_sup_pct": 11.312,
+          "ultimos_50": 5,
+          "ultimos_100": 6,
+          "ultimos_200": 17,
+          "ultimos_500": 40
+        },
+        {
+          "dezena": 42,
+          "frequencia": 327,
+          "frequencia_relativa": 0.105518,
+          "percentual_concursos": 10.552,
+          "esperado": 309.9,
+          "desvio": 17.1,
+          "z_score": 1.024,
+          "ic95_inf_pct": 9.519,
+          "ic95_sup_pct": 11.683,
+          "ultimos_50": 1,
+          "ultimos_100": 9,
+          "ultimos_200": 23,
+          "ultimos_500": 51
+        },
+        {
+          "dezena": 43,
+          "frequencia": 329,
+          "frequencia_relativa": 0.106163,
+          "percentual_concursos": 10.616,
+          "esperado": 309.9,
+          "desvio": 19.1,
+          "z_score": 1.144,
+          "ic95_inf_pct": 9.58,
+          "ic95_sup_pct": 11.75,
+          "ultimos_50": 8,
+          "ultimos_100": 15,
+          "ultimos_200": 22,
+          "ultimos_500": 58
+        },
+        {
+          "dezena": 44,
+          "frequencia": 327,
+          "frequencia_relativa": 0.105518,
+          "percentual_concursos": 10.552,
+          "esperado": 309.9,
+          "desvio": 17.1,
+          "z_score": 1.024,
+          "ic95_inf_pct": 9.519,
+          "ic95_sup_pct": 11.683,
+          "ultimos_50": 6,
+          "ultimos_100": 12,
+          "ultimos_200": 23,
+          "ultimos_500": 52
+        },
+        {
+          "dezena": 45,
+          "frequencia": 300,
+          "frequencia_relativa": 0.096805,
+          "percentual_concursos": 9.681,
+          "esperado": 309.9,
+          "desvio": -9.9,
+          "z_score": -0.593,
+          "ic95_inf_pct": 8.689,
+          "ic95_sup_pct": 10.772,
+          "ultimos_50": 1,
+          "ultimos_100": 7,
+          "ultimos_200": 17,
+          "ultimos_500": 48
+        },
+        {
+          "dezena": 46,
+          "frequencia": 322,
+          "frequencia_relativa": 0.103904,
+          "percentual_concursos": 10.39,
+          "esperado": 309.9,
+          "desvio": 12.1,
+          "z_score": 0.725,
+          "ic95_inf_pct": 9.365,
+          "ic95_sup_pct": 11.514,
+          "ultimos_50": 3,
+          "ultimos_100": 5,
+          "ultimos_200": 20,
+          "ultimos_500": 65
+        },
+        {
+          "dezena": 47,
+          "frequencia": 296,
+          "frequencia_relativa": 0.095515,
+          "percentual_concursos": 9.551,
+          "esperado": 309.9,
+          "desvio": -13.9,
+          "z_score": -0.832,
+          "ic95_inf_pct": 8.566,
+          "ic95_sup_pct": 10.637,
+          "ultimos_50": 6,
+          "ultimos_100": 10,
+          "ultimos_200": 19,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 48,
+          "frequencia": 290,
+          "frequencia_relativa": 0.093579,
+          "percentual_concursos": 9.358,
+          "esperado": 309.9,
+          "desvio": -19.9,
+          "z_score": -1.192,
+          "ic95_inf_pct": 8.382,
+          "ic95_sup_pct": 10.434,
+          "ultimos_50": 8,
+          "ultimos_100": 13,
+          "ultimos_200": 21,
+          "ultimos_500": 50
+        },
+        {
+          "dezena": 49,
+          "frequencia": 313,
+          "frequencia_relativa": 0.101,
+          "percentual_concursos": 10.1,
+          "esperado": 309.9,
+          "desvio": 3.1,
+          "z_score": 0.186,
+          "ic95_inf_pct": 9.088,
+          "ic95_sup_pct": 11.211,
+          "ultimos_50": 4,
+          "ultimos_100": 7,
+          "ultimos_200": 19,
+          "ultimos_500": 45
+        },
+        {
+          "dezena": 50,
+          "frequencia": 301,
+          "frequencia_relativa": 0.097128,
+          "percentual_concursos": 9.713,
+          "esperado": 309.9,
+          "desvio": -8.9,
+          "z_score": -0.533,
+          "ic95_inf_pct": 8.72,
+          "ic95_sup_pct": 10.806,
+          "ultimos_50": 2,
+          "ultimos_100": 8,
+          "ultimos_200": 16,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 51,
+          "frequencia": 312,
+          "frequencia_relativa": 0.100678,
+          "percentual_concursos": 10.068,
+          "esperado": 309.9,
+          "desvio": 2.1,
+          "z_score": 0.126,
+          "ic95_inf_pct": 9.057,
+          "ic95_sup_pct": 11.177,
+          "ultimos_50": 5,
+          "ultimos_100": 9,
+          "ultimos_200": 15,
+          "ultimos_500": 44
+        },
+        {
+          "dezena": 52,
+          "frequencia": 309,
+          "frequencia_relativa": 0.09971,
+          "percentual_concursos": 9.971,
+          "esperado": 309.9,
+          "desvio": -0.9,
+          "z_score": -0.054,
+          "ic95_inf_pct": 8.965,
+          "ic95_sup_pct": 11.076,
+          "ultimos_50": 2,
+          "ultimos_100": 6,
+          "ultimos_200": 19,
+          "ultimos_500": 49
+        },
+        {
+          "dezena": 53,
+          "frequencia": 352,
+          "frequencia_relativa": 0.113585,
+          "percentual_concursos": 11.359,
+          "esperado": 309.9,
+          "desvio": 42.1,
+          "z_score": 2.521,
+          "ic95_inf_pct": 10.289,
+          "ic95_sup_pct": 12.524,
+          "ultimos_50": 5,
+          "ultimos_100": 10,
+          "ultimos_200": 21,
+          "ultimos_500": 51
+        },
+        {
+          "dezena": 54,
+          "frequencia": 319,
+          "frequencia_relativa": 0.102936,
+          "percentual_concursos": 10.294,
+          "esperado": 309.9,
+          "desvio": 9.1,
+          "z_score": 0.545,
+          "ic95_inf_pct": 9.272,
+          "ic95_sup_pct": 11.413,
+          "ultimos_50": 2,
+          "ultimos_100": 9,
+          "ultimos_200": 18,
+          "ultimos_500": 50
+        },
+        {
+          "dezena": 55,
+          "frequencia": 265,
+          "frequencia_relativa": 0.085511,
+          "percentual_concursos": 8.551,
+          "esperado": 309.9,
+          "desvio": -44.9,
+          "z_score": -2.689,
+          "ic95_inf_pct": 7.617,
+          "ic95_sup_pct": 9.588,
+          "ultimos_50": 3,
+          "ultimos_100": 8,
+          "ultimos_200": 15,
+          "ultimos_500": 44
+        },
+        {
+          "dezena": 56,
+          "frequencia": 320,
+          "frequencia_relativa": 0.103259,
+          "percentual_concursos": 10.326,
+          "esperado": 309.9,
+          "desvio": 10.1,
+          "z_score": 0.605,
+          "ic95_inf_pct": 9.303,
+          "ic95_sup_pct": 11.447,
+          "ultimos_50": 2,
+          "ultimos_100": 5,
+          "ultimos_200": 15,
+          "ultimos_500": 52
+        },
+        {
+          "dezena": 57,
+          "frequencia": 296,
+          "frequencia_relativa": 0.095515,
+          "percentual_concursos": 9.551,
+          "esperado": 309.9,
+          "desvio": -13.9,
+          "z_score": -0.832,
+          "ic95_inf_pct": 8.566,
+          "ic95_sup_pct": 10.637,
+          "ultimos_50": 8,
+          "ultimos_100": 10,
+          "ultimos_200": 15,
+          "ultimos_500": 50
+        },
+        {
+          "dezena": 58,
+          "frequencia": 303,
+          "frequencia_relativa": 0.097773,
+          "percentual_concursos": 9.777,
+          "esperado": 309.9,
+          "desvio": -6.9,
+          "z_score": -0.413,
+          "ic95_inf_pct": 8.781,
+          "ic95_sup_pct": 10.873,
+          "ultimos_50": 4,
+          "ultimos_100": 15,
+          "ultimos_200": 26,
+          "ultimos_500": 50
+        },
+        {
+          "dezena": 59,
+          "frequencia": 297,
+          "frequencia_relativa": 0.095837,
+          "percentual_concursos": 9.584,
+          "esperado": 309.9,
+          "desvio": -12.9,
+          "z_score": -0.772,
+          "ic95_inf_pct": 8.597,
+          "ic95_sup_pct": 10.671,
+          "ultimos_50": 5,
+          "ultimos_100": 8,
+          "ultimos_200": 17,
+          "ultimos_500": 48
+        },
+        {
+          "dezena": 60,
+          "frequencia": 300,
+          "frequencia_relativa": 0.096805,
+          "percentual_concursos": 9.681,
+          "esperado": 309.9,
+          "desvio": -9.9,
+          "z_score": -0.593,
+          "ic95_inf_pct": 8.689,
+          "ic95_sup_pct": 10.772,
+          "ultimos_50": 5,
+          "ultimos_100": 12,
+          "ultimos_200": 23,
+          "ultimos_500": 53
+        }
+      ]
+    },
+    "delays": {
+      "expected_gap_theoretical": 9.0,
+      "warning": "Atraso histórico NÃO aumenta a probabilidade futura de uma dezena. Em sorteios independentes, cada dezena mantém probabilidade exata de 6/60 = 10% por concurso.",
+      "top_10_delayed": [
+        {
+          "dezena": 26,
+          "atraso_atual": 52,
+          "maior_atraso_historico": 88,
+          "intervalo_medio": 11.07,
+          "intervalo_mediano": 8.0,
+          "desvio_padrao_intervalo": 11.33,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 250,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 56,
+          "atraso_atual": 41,
+          "maior_atraso_historico": 67,
+          "intervalo_medio": 8.56,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.03,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 320,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 15,
+          "atraso_atual": 39,
+          "maior_atraso_historico": 65,
+          "intervalo_medio": 10.09,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 10.8,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 276,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 45,
+          "atraso_atual": 28,
+          "maior_atraso_historico": 62,
+          "intervalo_medio": 9.17,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.53,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 300,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 52,
+          "atraso_atual": 28,
+          "maior_atraso_historico": 57,
+          "intervalo_medio": 8.97,
+          "intervalo_mediano": 6.5,
+          "desvio_padrao_intervalo": 9.03,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 309,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 55,
+          "atraso_atual": 24,
+          "maior_atraso_historico": 72,
+          "intervalo_medio": 10.61,
+          "intervalo_mediano": 8.0,
+          "desvio_padrao_intervalo": 10.76,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 265,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 2,
+          "atraso_atual": 22,
+          "maior_atraso_historico": 61,
+          "intervalo_medio": 8.97,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.49,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 309,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 7,
+          "atraso_atual": 21,
+          "maior_atraso_historico": 65,
+          "intervalo_medio": 9.67,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 10.58,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 289,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 5,
+          "atraso_atual": 20,
+          "maior_atraso_historico": 46,
+          "intervalo_medio": 8.16,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.31,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 337,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 41,
+          "atraso_atual": 20,
+          "maior_atraso_historico": 60,
+          "intervalo_medio": 8.77,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 10.72,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 316,
+          "nunca_sorteada": false
+        }
+      ],
+      "all_balls": [
+        {
+          "dezena": 1,
+          "atraso_atual": 5,
+          "maior_atraso_historico": 49,
+          "intervalo_medio": 9.27,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.18,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 302,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 2,
+          "atraso_atual": 22,
+          "maior_atraso_historico": 61,
+          "intervalo_medio": 8.97,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.49,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 309,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 3,
+          "atraso_atual": 7,
+          "maior_atraso_historico": 51,
+          "intervalo_medio": 9.86,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 10.07,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 285,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 4,
+          "atraso_atual": 8,
+          "maior_atraso_historico": 55,
+          "intervalo_medio": 8.45,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 9.29,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 328,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 5,
+          "atraso_atual": 20,
+          "maior_atraso_historico": 46,
+          "intervalo_medio": 8.16,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.31,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 337,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 6,
+          "atraso_atual": 12,
+          "maior_atraso_historico": 58,
+          "intervalo_medio": 8.76,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.49,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 317,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 7,
+          "atraso_atual": 21,
+          "maior_atraso_historico": 65,
+          "intervalo_medio": 9.67,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 10.58,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 289,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 8,
+          "atraso_atual": 2,
+          "maior_atraso_historico": 60,
+          "intervalo_medio": 9.19,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 9.47,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 304,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 9,
+          "atraso_atual": 5,
+          "maior_atraso_historico": 53,
+          "intervalo_medio": 9.41,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.96,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 298,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 10,
+          "atraso_atual": 9,
+          "maior_atraso_historico": 54,
+          "intervalo_medio": 7.48,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 8.46,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 365,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 11,
+          "atraso_atual": 6,
+          "maior_atraso_historico": 64,
+          "intervalo_medio": 8.51,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.52,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 326,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 12,
+          "atraso_atual": 2,
+          "maior_atraso_historico": 61,
+          "intervalo_medio": 9.81,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.76,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 286,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 13,
+          "atraso_atual": 19,
+          "maior_atraso_historico": 53,
+          "intervalo_medio": 8.76,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.88,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 316,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 14,
+          "atraso_atual": 1,
+          "maior_atraso_historico": 53,
+          "intervalo_medio": 9.05,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.94,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 307,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 15,
+          "atraso_atual": 39,
+          "maior_atraso_historico": 65,
+          "intervalo_medio": 10.09,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 10.8,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 276,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 16,
+          "atraso_atual": 1,
+          "maior_atraso_historico": 43,
+          "intervalo_medio": 8.64,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.08,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 322,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 17,
+          "atraso_atual": 5,
+          "maior_atraso_historico": 59,
+          "intervalo_medio": 8.35,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.88,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 331,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 18,
+          "atraso_atual": 10,
+          "maior_atraso_historico": 56,
+          "intervalo_medio": 9.47,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 9.43,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 295,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 19,
+          "atraso_atual": 8,
+          "maior_atraso_historico": 82,
+          "intervalo_medio": 9.39,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.86,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 298,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 20,
+          "atraso_atual": 6,
+          "maior_atraso_historico": 69,
+          "intervalo_medio": 9.32,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.14,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 300,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 21,
+          "atraso_atual": 11,
+          "maior_atraso_historico": 67,
+          "intervalo_medio": 10.8,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 11.8,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 262,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 22,
+          "atraso_atual": 5,
+          "maior_atraso_historico": 50,
+          "intervalo_medio": 10.03,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 9.18,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 281,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 23,
+          "atraso_atual": 8,
+          "maior_atraso_historico": 64,
+          "intervalo_medio": 8.47,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 9.84,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 326,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 24,
+          "atraso_atual": 11,
+          "maior_atraso_historico": 58,
+          "intervalo_medio": 8.93,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.23,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 310,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 25,
+          "atraso_atual": 1,
+          "maior_atraso_historico": 80,
+          "intervalo_medio": 9.12,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.42,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 306,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 26,
+          "atraso_atual": 52,
+          "maior_atraso_historico": 88,
+          "intervalo_medio": 11.07,
+          "intervalo_mediano": 8.0,
+          "desvio_padrao_intervalo": 11.33,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 250,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 27,
+          "atraso_atual": 9,
+          "maior_atraso_historico": 51,
+          "intervalo_medio": 8.27,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.64,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 334,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 28,
+          "atraso_atual": 0,
+          "maior_atraso_historico": 50,
+          "intervalo_medio": 8.56,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.53,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 323,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 29,
+          "atraso_atual": 7,
+          "maior_atraso_historico": 59,
+          "intervalo_medio": 9.13,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.75,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 306,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 30,
+          "atraso_atual": 0,
+          "maior_atraso_historico": 39,
+          "intervalo_medio": 8.36,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 8.17,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 332,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 31,
+          "atraso_atual": 15,
+          "maior_atraso_historico": 59,
+          "intervalo_medio": 9.71,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 9.61,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 287,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 32,
+          "atraso_atual": 6,
+          "maior_atraso_historico": 73,
+          "intervalo_medio": 8.45,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.1,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 327,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 33,
+          "atraso_atual": 0,
+          "maior_atraso_historico": 56,
+          "intervalo_medio": 8.33,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.62,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 333,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 34,
+          "atraso_atual": 1,
+          "maior_atraso_historico": 72,
+          "intervalo_medio": 8.48,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.35,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 326,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 35,
+          "atraso_atual": 1,
+          "maior_atraso_historico": 61,
+          "intervalo_medio": 8.46,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.26,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 327,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 36,
+          "atraso_atual": 3,
+          "maior_atraso_historico": 57,
+          "intervalo_medio": 8.79,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.4,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 317,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 37,
+          "atraso_atual": 2,
+          "maior_atraso_historico": 52,
+          "intervalo_medio": 8.24,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.51,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 336,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 38,
+          "atraso_atual": 13,
+          "maior_atraso_historico": 77,
+          "intervalo_medio": 8.33,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 9.47,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 331,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 39,
+          "atraso_atual": 2,
+          "maior_atraso_historico": 60,
+          "intervalo_medio": 9.39,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.7,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 299,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 40,
+          "atraso_atual": 6,
+          "maior_atraso_historico": 78,
+          "intervalo_medio": 9.46,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 10.51,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 296,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 41,
+          "atraso_atual": 20,
+          "maior_atraso_historico": 60,
+          "intervalo_medio": 8.77,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 10.72,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 316,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 42,
+          "atraso_atual": 18,
+          "maior_atraso_historico": 108,
+          "intervalo_medio": 8.44,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.56,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 327,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 43,
+          "atraso_atual": 0,
+          "maior_atraso_historico": 60,
+          "intervalo_medio": 8.44,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.35,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 329,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 44,
+          "atraso_atual": 3,
+          "maior_atraso_historico": 64,
+          "intervalo_medio": 8.41,
+          "intervalo_mediano": 5.5,
+          "desvio_padrao_intervalo": 9.16,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 327,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 45,
+          "atraso_atual": 28,
+          "maior_atraso_historico": 62,
+          "intervalo_medio": 9.17,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.53,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 300,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 46,
+          "atraso_atual": 4,
+          "maior_atraso_historico": 47,
+          "intervalo_medio": 8.63,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.95,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 322,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 47,
+          "atraso_atual": 4,
+          "maior_atraso_historico": 49,
+          "intervalo_medio": 9.48,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.37,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 296,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 48,
+          "atraso_atual": 12,
+          "maior_atraso_historico": 50,
+          "intervalo_medio": 9.57,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.75,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 290,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 49,
+          "atraso_atual": 6,
+          "maior_atraso_historico": 78,
+          "intervalo_medio": 8.91,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.91,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 313,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 50,
+          "atraso_atual": 12,
+          "maior_atraso_historico": 75,
+          "intervalo_medio": 9.25,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.82,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 301,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 51,
+          "atraso_atual": 0,
+          "maior_atraso_historico": 75,
+          "intervalo_medio": 8.92,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.26,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 312,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 52,
+          "atraso_atual": 28,
+          "maior_atraso_historico": 57,
+          "intervalo_medio": 8.97,
+          "intervalo_mediano": 6.5,
+          "desvio_padrao_intervalo": 9.03,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 309,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 53,
+          "atraso_atual": 3,
+          "maior_atraso_historico": 41,
+          "intervalo_medio": 7.8,
+          "intervalo_mediano": 5.0,
+          "desvio_padrao_intervalo": 7.51,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 352,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 54,
+          "atraso_atual": 16,
+          "maior_atraso_historico": 61,
+          "intervalo_medio": 8.67,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 8.91,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 319,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 55,
+          "atraso_atual": 24,
+          "maior_atraso_historico": 72,
+          "intervalo_medio": 10.61,
+          "intervalo_mediano": 8.0,
+          "desvio_padrao_intervalo": 10.76,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 265,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 56,
+          "atraso_atual": 41,
+          "maior_atraso_historico": 67,
+          "intervalo_medio": 8.56,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.03,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 320,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 57,
+          "atraso_atual": 0,
+          "maior_atraso_historico": 57,
+          "intervalo_medio": 9.47,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.22,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 296,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 58,
+          "atraso_atual": 10,
+          "maior_atraso_historico": 64,
+          "intervalo_medio": 9.19,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 10.02,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 303,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 59,
+          "atraso_atual": 3,
+          "maior_atraso_historico": 58,
+          "intervalo_medio": 9.45,
+          "intervalo_mediano": 7.0,
+          "desvio_padrao_intervalo": 9.79,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 297,
+          "nunca_sorteada": false
+        },
+        {
+          "dezena": 60,
+          "atraso_atual": 2,
+          "maior_atraso_historico": 64,
+          "intervalo_medio": 9.33,
+          "intervalo_mediano": 6.0,
+          "desvio_padrao_intervalo": 9.72,
+          "intervalo_teorico_esperado": 9.0,
+          "total_aparicoes": 300,
+          "nunca_sorteada": false
+        }
+      ]
+    },
+    "parity": {
+      "distribution": [
+        {
+          "pares": 0,
+          "impares": 6,
+          "observado": 40,
+          "percentual_observado": 1.291,
+          "probabilidade_teorica_pct": 1.186,
+          "esperado": 36.76,
+          "desvio": 3.24
+        },
+        {
+          "pares": 1,
+          "impares": 5,
+          "observado": 272,
+          "percentual_observado": 8.777,
+          "probabilidade_teorica_pct": 8.5395,
+          "esperado": 264.64,
+          "desvio": 7.36
+        },
+        {
+          "pares": 2,
+          "impares": 4,
+          "observado": 745,
+          "percentual_observado": 24.04,
+          "probabilidade_teorica_pct": 23.8119,
+          "esperado": 737.93,
+          "desvio": 7.07
+        },
+        {
+          "pares": 3,
+          "impares": 3,
+          "observado": 956,
+          "percentual_observado": 30.849,
+          "probabilidade_teorica_pct": 32.9251,
+          "esperado": 1020.35,
+          "desvio": -64.35
+        },
+        {
+          "pares": 4,
+          "impares": 2,
+          "observado": 754,
+          "percentual_observado": 24.33,
+          "probabilidade_teorica_pct": 23.8119,
+          "esperado": 737.93,
+          "desvio": 16.07
+        },
+        {
+          "pares": 5,
+          "impares": 1,
+          "observado": 294,
+          "percentual_observado": 9.487,
+          "probabilidade_teorica_pct": 8.5395,
+          "esperado": 264.64,
+          "desvio": 29.36
+        },
+        {
+          "pares": 6,
+          "impares": 0,
+          "observado": 38,
+          "percentual_observado": 1.226,
+          "probabilidade_teorica_pct": 1.186,
+          "esperado": 36.76,
+          "desvio": 1.24
+        }
+      ],
+      "chi2_test": {
+        "chi2": 8.2672,
+        "df": 6,
+        "p_value": 0.219173,
+        "grouped_tails": false
+      }
+    },
+    "ranges": {
+      "decade_bands": [
+        {
+          "faixa": "01-10",
+          "observado": 3134,
+          "percentual_bolas": 16.855,
+          "esperado": 3099.0,
+          "desvio": 35.0
+        },
+        {
+          "faixa": "11-20",
+          "observado": 3057,
+          "percentual_bolas": 16.441,
+          "esperado": 3099.0,
+          "desvio": -42.0
+        },
+        {
+          "faixa": "21-30",
+          "observado": 3030,
+          "percentual_bolas": 16.296,
+          "esperado": 3099.0,
+          "desvio": -69.0
+        },
+        {
+          "faixa": "31-40",
+          "observado": 3179,
+          "percentual_bolas": 17.097,
+          "esperado": 3099.0,
+          "desvio": 80.0
+        },
+        {
+          "faixa": "41-50",
+          "observado": 3121,
+          "percentual_bolas": 16.785,
+          "esperado": 3099.0,
+          "desvio": 22.0
+        },
+        {
+          "faixa": "51-60",
+          "observado": 3073,
+          "percentual_bolas": 16.527,
+          "esperado": 3099.0,
+          "desvio": -26.0
+        }
+      ],
+      "profiles": [
+        {
+          "perfil": "2-2-1-1-0-0",
+          "observado": 1116,
+          "percentual_observado": 36.012,
+          "probabilidade_teorica_pct": 36.4035,
+          "esperado": 1128.14
+        },
+        {
+          "perfil": "2-1-1-1-1-0",
+          "observado": 849,
+          "percentual_observado": 27.396,
+          "probabilidade_teorica_pct": 26.9656,
+          "esperado": 835.66
+        },
+        {
+          "perfil": "3-1-1-1-0-0",
+          "observado": 482,
+          "percentual_observado": 15.553,
+          "probabilidade_teorica_pct": 14.3816,
+          "esperado": 445.69
+        },
+        {
+          "perfil": "3-2-1-0-0-0",
+          "observado": 379,
+          "percentual_observado": 12.23,
+          "probabilidade_teorica_pct": 12.9435,
+          "esperado": 401.12
+        },
+        {
+          "perfil": "2-2-2-0-0-0",
+          "observado": 110,
+          "percentual_observado": 3.55,
+          "probabilidade_teorica_pct": 3.6404,
+          "esperado": 112.81
+        },
+        {
+          "perfil": "4-1-1-0-0-0",
+          "observado": 71,
+          "percentual_observado": 2.291,
+          "probabilidade_teorica_pct": 2.5168,
+          "esperado": 78.0
+        },
+        {
+          "perfil": "1-1-1-1-1-1",
+          "observado": 60,
+          "percentual_observado": 1.936,
+          "probabilidade_teorica_pct": 1.9974,
+          "esperado": 61.9
+        },
+        {
+          "perfil": "4-2-0-0-0-0",
+          "observado": 19,
+          "percentual_observado": 0.613,
+          "probabilidade_teorica_pct": 0.5663,
+          "esperado": 17.55
+        },
+        {
+          "perfil": "3-3-0-0-0-0",
+          "observado": 10,
+          "percentual_observado": 0.323,
+          "probabilidade_teorica_pct": 0.4314,
+          "esperado": 13.37
+        },
+        {
+          "perfil": "5-1-0-0-0-0",
+          "observado": 3,
+          "percentual_observado": 0.097,
+          "probabilidade_teorica_pct": 0.151,
+          "esperado": 4.68
+        },
+        {
+          "perfil": "6-0-0-0-0-0",
+          "observado": 0,
+          "percentual_observado": 0.0,
+          "probabilidade_teorica_pct": 0.0025,
+          "esperado": 0.08
+        }
+      ],
+      "low_mid_high": {
+        "01-20": 6191,
+        "21-40": 6209,
+        "41-60": 6194,
+        "esperado_por_terco": 6198.0
+      }
+    },
+    "sums": {
+      "n_concursos": 3099,
+      "min": 63,
+      "max": 331,
+      "mean": 183.068,
+      "median": 184.0,
+      "mode": 182,
+      "mode_count": 43,
+      "std": 39.97,
+      "q1": 155.0,
+      "q3": 211.0,
+      "skewness": 0.0049,
+      "excess_kurtosis": -0.165,
+      "theoretical_mean": 183.0,
+      "theoretical_std": 40.5832,
+      "theoretical_variance": 1647.0,
+      "ks_test_vs_exact_combinatorial": {
+        "d_statistic": 0.01914,
+        "p_value_asymptotic_conservative": 0.20358
+      }
+    },
+    "sequences": {
+      "mean_consecutive_pairs_observed": 0.4934,
+      "mean_consecutive_pairs_theoretical": 0.5,
+      "draws_with_at_least_one_consecutive_pair": 1302,
+      "draws_with_at_least_one_consecutive_pair_pct": 42.014,
+      "draws_with_triple_or_more_consecutive": 98,
+      "mean_internal_gap": 8.723,
+      "median_internal_gap": 7.0,
+      "max_internal_gap": 44,
+      "distribution": [
+        {
+          "pares_consecutivos": 0,
+          "observado": 1797,
+          "percentual_observado": 57.986,
+          "probabilidade_teorica_pct": 57.9054,
+          "esperado": 1794.49
+        },
+        {
+          "pares_consecutivos": 1,
+          "observado": 1084,
+          "percentual_observado": 34.979,
+          "probabilidade_teorica_pct": 34.7432,
+          "esperado": 1076.69
+        },
+        {
+          "pares_consecutivos": 2,
+          "observado": 210,
+          "percentual_observado": 6.776,
+          "probabilidade_teorica_pct": 6.8124,
+          "esperado": 211.12
+        },
+        {
+          "pares_consecutivos": 3,
+          "observado": 7,
+          "percentual_observado": 0.226,
+          "probabilidade_teorica_pct": 0.524,
+          "esperado": 16.24
+        },
+        {
+          "pares_consecutivos": 4,
+          "observado": 1,
+          "percentual_observado": 0.032,
+          "probabilidade_teorica_pct": 0.0148,
+          "esperado": 0.46
+        },
+        {
+          "pares_consecutivos": 5,
+          "observado": 0,
+          "percentual_observado": 0.0,
+          "probabilidade_teorica_pct": 0.0001,
+          "esperado": 0.0
+        }
+      ]
+    },
+    "pairs_and_triples": {
+      "pairs": {
+        "total_combinacoes_testadas": 1770,
+        "esperado_por_combinacao": 26.263,
+        "significativas_p_bruto_05": 107,
+        "esperado_falsos_positivos_bruto_05": 88.5,
+        "significativas_fdr_bh_05": 0,
+        "significativas_bonferroni_05": 0,
+        "top": [
+          {
+            "combinacao": [
+              36,
+              53
+            ],
+            "observado": 43,
+            "esperado": 26.26,
+            "desvio": 16.74,
+            "p_valor_bruto": 0.002234,
+            "q_valor_fdr_bh": 0.60761,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 31.97,
+            "ic95_freq_sup": 57.76
+          },
+          {
+            "combinacao": [
+              5,
+              27
+            ],
+            "observado": 43,
+            "esperado": 26.26,
+            "desvio": 16.74,
+            "p_valor_bruto": 0.002234,
+            "q_valor_fdr_bh": 0.60761,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 31.97,
+            "ic95_freq_sup": 57.76
+          },
+          {
+            "combinacao": [
+              23,
+              53
+            ],
+            "observado": 42,
+            "esperado": 26.26,
+            "desvio": 15.74,
+            "p_valor_bruto": 0.004197,
+            "q_valor_fdr_bh": 0.617852,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 31.12,
+            "ic95_freq_sup": 56.61
+          },
+          {
+            "combinacao": [
+              38,
+              53
+            ],
+            "observado": 42,
+            "esperado": 26.26,
+            "desvio": 15.74,
+            "p_valor_bruto": 0.004197,
+            "q_valor_fdr_bh": 0.617852,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 31.12,
+            "ic95_freq_sup": 56.61
+          },
+          {
+            "combinacao": [
+              4,
+              52
+            ],
+            "observado": 42,
+            "esperado": 26.26,
+            "desvio": 15.74,
+            "p_valor_bruto": 0.004197,
+            "q_valor_fdr_bh": 0.617852,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 31.12,
+            "ic95_freq_sup": 56.61
+          },
+          {
+            "combinacao": [
+              41,
+              58
+            ],
+            "observado": 41,
+            "esperado": 26.26,
+            "desvio": 14.74,
+            "p_valor_bruto": 0.007714,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 30.27,
+            "ic95_freq_sup": 55.47
+          },
+          {
+            "combinacao": [
+              5,
+              11
+            ],
+            "observado": 41,
+            "esperado": 26.26,
+            "desvio": 14.74,
+            "p_valor_bruto": 0.007714,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 30.27,
+            "ic95_freq_sup": 55.47
+          },
+          {
+            "combinacao": [
+              10,
+              33
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              41,
+              53
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              6,
+              28
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              42,
+              49
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              6,
+              34
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              46,
+              54
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              10,
+              25
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          },
+          {
+            "combinacao": [
+              10,
+              28
+            ],
+            "observado": 40,
+            "esperado": 26.26,
+            "desvio": 13.74,
+            "p_valor_bruto": 0.010504,
+            "q_valor_fdr_bh": 0.65906,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 29.42,
+            "ic95_freq_sup": 54.32
+          }
+        ],
+        "max_observado": 43,
+        "min_observado": 10
+      },
+      "triples": {
+        "total_combinacoes_testadas": 34220,
+        "esperado_por_combinacao": 1.811,
+        "significativas_p_bruto_05": 1336,
+        "esperado_falsos_positivos_bruto_05": 1711.0,
+        "significativas_fdr_bh_05": 0,
+        "significativas_bonferroni_05": 0,
+        "top": [
+          {
+            "combinacao": [
+              5,
+              24,
+              25
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              29,
+              38,
+              50
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              4,
+              28,
+              30
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              6,
+              11,
+              40
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              4,
+              27,
+              52
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              4,
+              17,
+              52
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              29,
+              32,
+              38
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              9,
+              41,
+              49
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              36,
+              53,
+              55
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              24,
+              25,
+              42
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              10,
+              32,
+              49
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              4,
+              52,
+              56
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              8,
+              11,
+              39
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              4,
+              36,
+              53
+            ],
+            "observado": 8,
+            "esperado": 1.81,
+            "desvio": 6.19,
+            "p_valor_bruto": 0.000581,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 4.06,
+            "ic95_freq_sup": 15.76
+          },
+          {
+            "combinacao": [
+              14,
+              26,
+              36
+            ],
+            "observado": 7,
+            "esperado": 1.81,
+            "desvio": 5.19,
+            "p_valor_bruto": 0.002648,
+            "q_valor_fdr_bh": 0.879894,
+            "p_valor_bonferroni": 1.0,
+            "significativo_fdr_05": false,
+            "ic95_freq_inf": 3.39,
+            "ic95_freq_sup": 14.43
+          }
+        ],
+        "max_observado": 8,
+        "min_observado": 0
+      }
+    },
+    "repetitions": {
+      "n_pares_consecutivos": 3098,
+      "mean_overlap_consecutive": 0.581,
+      "mean_overlap_theoretical": 0.6,
+      "distribution": [
+        {
+          "repetidas": 0,
+          "observado": 1609,
+          "percentual_observado": 51.937,
+          "probabilidade_teorica_pct": 51.5884,
+          "esperado": 1598.21
+        },
+        {
+          "repetidas": 1,
+          "observado": 1208,
+          "percentual_observado": 38.993,
+          "probabilidade_teorica_pct": 37.9017,
+          "esperado": 1174.2
+        },
+        {
+          "repetidas": 2,
+          "observado": 254,
+          "percentual_observado": 8.199,
+          "probabilidade_teorica_pct": 9.4754,
+          "esperado": 293.55
+        },
+        {
+          "repetidas": 3,
+          "observado": 25,
+          "percentual_observado": 0.807,
+          "probabilidade_teorica_pct": 0.9909,
+          "esperado": 30.7
+        },
+        {
+          "repetidas": 4,
+          "observado": 1,
+          "percentual_observado": 0.032,
+          "probabilidade_teorica_pct": 0.0429,
+          "esperado": 1.33
+        },
+        {
+          "repetidas": 5,
+          "observado": 1,
+          "percentual_observado": 0.032,
+          "probabilidade_teorica_pct": 0.0006,
+          "esperado": 0.02
+        },
+        {
+          "repetidas": 6,
+          "observado": 0,
+          "percentual_observado": 0.0,
+          "probabilidade_teorica_pct": 0.0,
+          "esperado": 0.0
+        }
+      ],
+      "lags": {
+        "lag_1": {
+          "media_observada": 0.581,
+          "media_teorica": 0.6,
+          "maximo": 5
+        },
+        "lag_2": {
+          "media_observada": 0.5912,
+          "media_teorica": 0.6,
+          "maximo": 4
+        },
+        "lag_3": {
+          "media_observada": 0.603,
+          "media_teorica": 0.6,
+          "maximo": 3
+        },
+        "lag_5": {
+          "media_observada": 0.6189,
+          "media_teorica": 0.6,
+          "maximo": 4
+        },
+        "lag_10": {
+          "media_observada": 0.5918,
+          "media_teorica": 0.6,
+          "maximo": 4
+        }
+      },
+      "combinacoes_identicas_na_historia": [],
+      "pares_de_concursos_com_5_dezenas_em_comum": 26
+    },
+    "positions": {
+      "positions": [
+        {
+          "posicao": 1,
+          "media_observada": 8.6,
+          "media_teorica": 8.714,
+          "mediana": 7.0,
+          "desvio_padrao": 6.965,
+          "min": 1,
+          "max": 50
+        },
+        {
+          "posicao": 2,
+          "media_observada": 17.362,
+          "media_teorica": 17.429,
+          "mediana": 16.0,
+          "desvio_padrao": 9.116,
+          "min": 2,
+          "max": 51
+        },
+        {
+          "posicao": 3,
+          "media_observada": 26.299,
+          "media_teorica": 26.143,
+          "mediana": 26.0,
+          "desvio_padrao": 9.994,
+          "min": 3,
+          "max": 56
+        },
+        {
+          "posicao": 4,
+          "media_observada": 35.036,
+          "media_teorica": 34.857,
+          "mediana": 35.0,
+          "desvio_padrao": 9.804,
+          "min": 7,
+          "max": 58
+        },
+        {
+          "posicao": 5,
+          "media_observada": 43.558,
+          "media_teorica": 43.571,
+          "mediana": 45.0,
+          "desvio_padrao": 8.988,
+          "min": 11,
+          "max": 59
+        },
+        {
+          "posicao": 6,
+          "media_observada": 52.213,
+          "media_teorica": 52.286,
+          "mediana": 54.0,
+          "desvio_padrao": 6.971,
+          "min": 22,
+          "max": 60
+        }
+      ]
+    },
+    "temporal_independence": {
+      "autocorrelacao_soma_lag1": -0.0227,
+      "p_valor_soma_lag1": 0.206573,
+      "autocorrelacao_pares_lag1": -0.0123,
+      "p_valor_pares_lag1": 0.495133,
+      "runs_test_soma_vs_183": {
+        "runs_observados": 1574,
+        "runs_esperados": 1540.91,
+        "z_score": 1.193,
+        "p_value": 0.232919
+      }
+    },
+    "periods": [
+      {
+        "inicio_concurso": 1,
+        "fim_concurso": 500,
+        "inicio_data": "1996-03-11",
+        "fim_data": "2003-09-27",
+        "n_concursos": 500,
+        "soma_media": 185.13,
+        "pares_medio": 3.002,
+        "chi2_ajustado_uniformidade": 69.3578,
+        "p_valor_uniformidade": 0.167678
+      },
+      {
+        "inicio_concurso": 501,
+        "fim_concurso": 1000,
+        "inicio_data": "2003-10-01",
+        "fim_data": "2008-08-30",
+        "n_concursos": 500,
+        "soma_media": 184.81,
+        "pares_medio": 2.938,
+        "chi2_ajustado_uniformidade": 48.0304,
+        "p_valor_uniformidade": 0.845615
+      },
+      {
+        "inicio_concurso": 1001,
+        "fim_concurso": 1500,
+        "inicio_data": "2008-09-03",
+        "fim_data": "2013-06-05",
+        "n_concursos": 500,
+        "soma_media": 180.38,
+        "pares_medio": 3.072,
+        "chi2_ajustado_uniformidade": 73.1163,
+        "p_valor_uniformidade": 0.102295
+      },
+      {
+        "inicio_concurso": 1501,
+        "fim_concurso": 2000,
+        "inicio_data": "2013-06-08",
+        "fim_data": "2017-12-31",
+        "n_concursos": 500,
+        "soma_media": 181.0,
+        "pares_medio": 3.036,
+        "chi2_ajustado_uniformidade": 56.2904,
+        "p_valor_uniformidade": 0.576014
+      },
+      {
+        "inicio_concurso": 2001,
+        "fim_concurso": 2500,
+        "inicio_data": "2018-01-03",
+        "fim_data": "2022-07-13",
+        "n_concursos": 500,
+        "soma_media": 184.02,
+        "pares_medio": 3.028,
+        "chi2_ajustado_uniformidade": 88.937,
+        "p_valor_uniformidade": 0.00711
+      },
+      {
+        "inicio_concurso": 2501,
+        "fim_concurso": 3000,
+        "inicio_data": "2022-07-16",
+        "fim_data": "2026-04-25",
+        "n_concursos": 500,
+        "soma_media": 183.68,
+        "pares_medio": 3.01,
+        "chi2_ajustado_uniformidade": 56.0281,
+        "p_valor_uniformidade": 0.585753
+      },
+      {
+        "inicio_concurso": 3001,
+        "fim_concurso": 3099,
+        "inicio_data": "2026-04-28",
+        "fim_data": "2026-12-15",
+        "n_concursos": 99,
+        "soma_media": 180.01,
+        "pares_medio": 3.04,
+        "chi2_ajustado_uniformidade": 67.9173,
+        "p_valor_uniformidade": 0.199465
+      }
+    ],
+    "mega_da_virada": {
+      "n_edicoes": 17,
+      "small_sample_warning": "AMOSTRA PEQUENA (N = 17 edições). Com apenas 17 sorteios, a variabilidade aleatória é enorme: espera-se teoricamente cerca de 10.0 dezenas nunca sorteadas por puro acaso. Nenhuma recorrência nessa amostra constitui vantagem probabilística.",
+      "editions": [
+        {
+          "ano": 2009,
+          "concurso": 1140,
+          "data": "2009-12-31",
+          "dezenas": [
+            10,
+            27,
+            40,
+            46,
+            49,
+            58
+          ],
+          "soma": 230,
+          "pares": 4,
+          "impares": 2,
+          "ganhadores_sena": 2,
+          "valor_arrecadado": 435346884.0
+        },
+        {
+          "ano": 2010,
+          "concurso": 1245,
+          "data": "2010-12-31",
+          "dezenas": [
+            2,
+            10,
+            34,
+            37,
+            43,
+            50
+          ],
+          "soma": 176,
+          "pares": 4,
+          "impares": 2,
+          "ganhadores_sena": 4,
+          "valor_arrecadado": 472524744.0
+        },
+        {
+          "ano": 2011,
+          "concurso": 1350,
+          "data": "2011-12-31",
+          "dezenas": [
+            3,
+            4,
+            29,
+            36,
+            45,
+            55
+          ],
+          "soma": 172,
+          "pares": 2,
+          "impares": 4,
+          "ganhadores_sena": 5,
+          "valor_arrecadado": 549326718.0
+        },
+        {
+          "ano": 2012,
+          "concurso": 1455,
+          "data": "2012-12-31",
+          "dezenas": [
+            14,
+            32,
+            33,
+            36,
+            41,
+            52
+          ],
+          "soma": 208,
+          "pares": 4,
+          "impares": 2,
+          "ganhadores_sena": 3,
+          "valor_arrecadado": 640548924.0
+        },
+        {
+          "ano": 2013,
+          "concurso": 1560,
+          "data": "2013-12-31",
+          "dezenas": [
+            20,
+            30,
+            36,
+            38,
+            47,
+            53
+          ],
+          "soma": 224,
+          "pares": 4,
+          "impares": 2,
+          "ganhadores_sena": 4,
+          "valor_arrecadado": 758218978.0
+        },
+        {
+          "ano": 2014,
+          "concurso": 1665,
+          "data": "2014-12-31",
+          "dezenas": [
+            1,
+            5,
+            11,
+            16,
+            20,
+            56
+          ],
+          "soma": 109,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 4,
+          "valor_arrecadado": 871318160.0
+        },
+        {
+          "ano": 2015,
+          "concurso": 1775,
+          "data": "2015-12-31",
+          "dezenas": [
+            2,
+            18,
+            31,
+            42,
+            51,
+            56
+          ],
+          "soma": 200,
+          "pares": 4,
+          "impares": 2,
+          "ganhadores_sena": 6,
+          "valor_arrecadado": 620312112.0
+        },
+        {
+          "ano": 2016,
+          "concurso": 1890,
+          "data": "2016-12-31",
+          "dezenas": [
+            5,
+            11,
+            22,
+            24,
+            51,
+            53
+          ],
+          "soma": 166,
+          "pares": 2,
+          "impares": 4,
+          "ganhadores_sena": 6,
+          "valor_arrecadado": 735869326.5
+        },
+        {
+          "ano": 2017,
+          "concurso": 2000,
+          "data": "2017-12-31",
+          "dezenas": [
+            3,
+            6,
+            10,
+            17,
+            34,
+            37
+          ],
+          "soma": 107,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 17,
+          "valor_arrecadado": 890947368.5
+        },
+        {
+          "ano": 2018,
+          "concurso": 2110,
+          "data": "2018-12-31",
+          "dezenas": [
+            5,
+            10,
+            12,
+            18,
+            25,
+            33
+          ],
+          "soma": 103,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 52,
+          "valor_arrecadado": 886048366.0
+        },
+        {
+          "ano": 2019,
+          "concurso": 2220,
+          "data": "2019-12-31",
+          "dezenas": [
+            3,
+            35,
+            38,
+            40,
+            57,
+            58
+          ],
+          "soma": 231,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 4,
+          "valor_arrecadado": 1028882101.5
+        },
+        {
+          "ano": 2020,
+          "concurso": 2330,
+          "data": "2020-12-31",
+          "dezenas": [
+            17,
+            20,
+            22,
+            35,
+            41,
+            42
+          ],
+          "soma": 177,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 2,
+          "valor_arrecadado": 1175719054.5
+        },
+        {
+          "ano": 2021,
+          "concurso": 2440,
+          "data": "2021-12-31",
+          "dezenas": [
+            12,
+            15,
+            23,
+            32,
+            33,
+            46
+          ],
+          "soma": 161,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 2,
+          "valor_arrecadado": 1510256529.0
+        },
+        {
+          "ano": 2022,
+          "concurso": 2550,
+          "data": "2022-12-31",
+          "dezenas": [
+            4,
+            5,
+            10,
+            34,
+            58,
+            59
+          ],
+          "soma": 170,
+          "pares": 4,
+          "impares": 2,
+          "ganhadores_sena": 5,
+          "valor_arrecadado": 1958449342.5
+        },
+        {
+          "ano": 2023,
+          "concurso": 2670,
+          "data": "2023-12-31",
+          "dezenas": [
+            21,
+            24,
+            33,
+            41,
+            48,
+            56
+          ],
+          "soma": 223,
+          "pares": 3,
+          "impares": 3,
+          "ganhadores_sena": 5,
+          "valor_arrecadado": 2426252750.0
+        },
+        {
+          "ano": 2024,
+          "concurso": 2810,
+          "data": "2024-12-31",
+          "dezenas": [
+            1,
+            17,
+            19,
+            29,
+            50,
+            57
+          ],
+          "soma": 173,
+          "pares": 1,
+          "impares": 5,
+          "ganhadores_sena": 8,
+          "valor_arrecadado": 2490296805.0
+        },
+        {
+          "ano": 2025,
+          "concurso": 2955,
+          "data": "2026-01-01",
+          "dezenas": [
+            9,
+            13,
+            21,
+            32,
+            33,
+            59
+          ],
+          "soma": 167,
+          "pares": 1,
+          "impares": 5,
+          "ganhadores_sena": 6,
+          "valor_arrecadado": 3052431720.0
+        }
+      ],
+      "expected_frequency_per_ball": 1.7,
+      "most_frequent_balls": [
+        {
+          "dezena": 10,
+          "frequencia": 5
+        },
+        {
+          "dezena": 33,
+          "frequencia": 5
+        },
+        {
+          "dezena": 5,
+          "frequencia": 4
+        },
+        {
+          "dezena": 3,
+          "frequencia": 3
+        },
+        {
+          "dezena": 17,
+          "frequencia": 3
+        },
+        {
+          "dezena": 20,
+          "frequencia": 3
+        },
+        {
+          "dezena": 32,
+          "frequencia": 3
+        },
+        {
+          "dezena": 34,
+          "frequencia": 3
+        },
+        {
+          "dezena": 36,
+          "frequencia": 3
+        },
+        {
+          "dezena": 41,
+          "frequencia": 3
+        },
+        {
+          "dezena": 56,
+          "frequencia": 3
+        },
+        {
+          "dezena": 58,
+          "frequencia": 3
+        },
+        {
+          "dezena": 1,
+          "frequencia": 2
+        },
+        {
+          "dezena": 2,
+          "frequencia": 2
+        },
+        {
+          "dezena": 4,
+          "frequencia": 2
+        }
+      ],
+      "never_drawn_balls": [
+        7,
+        8,
+        26,
+        28,
+        39,
+        44,
+        54,
+        60
+      ],
+      "expected_never_drawn_theoretical": 10.01,
+      "parity": {
+        "distribution": [
+          {
+            "pares": 0,
+            "impares": 6,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 1.186,
+            "esperado": 0.2,
+            "desvio": -0.2
+          },
+          {
+            "pares": 1,
+            "impares": 5,
+            "observado": 2,
+            "percentual_observado": 11.765,
+            "probabilidade_teorica_pct": 8.5395,
+            "esperado": 1.45,
+            "desvio": 0.55
+          },
+          {
+            "pares": 2,
+            "impares": 4,
+            "observado": 2,
+            "percentual_observado": 11.765,
+            "probabilidade_teorica_pct": 23.8119,
+            "esperado": 4.05,
+            "desvio": -2.05
+          },
+          {
+            "pares": 3,
+            "impares": 3,
+            "observado": 7,
+            "percentual_observado": 41.176,
+            "probabilidade_teorica_pct": 32.9251,
+            "esperado": 5.6,
+            "desvio": 1.4
+          },
+          {
+            "pares": 4,
+            "impares": 2,
+            "observado": 6,
+            "percentual_observado": 35.294,
+            "probabilidade_teorica_pct": 23.8119,
+            "esperado": 4.05,
+            "desvio": 1.95
+          },
+          {
+            "pares": 5,
+            "impares": 1,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 8.5395,
+            "esperado": 1.45,
+            "desvio": -1.45
+          },
+          {
+            "pares": 6,
+            "impares": 0,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 1.186,
+            "esperado": 0.2,
+            "desvio": -0.2
+          }
+        ],
+        "chi2_test": {
+          "chi2": 4.055,
+          "df": 4,
+          "p_value": 0.398618,
+          "grouped_tails": true
+        }
+      },
+      "ranges": {
+        "decade_bands": [
+          {
+            "faixa": "01-10",
+            "observado": 20,
+            "percentual_bolas": 19.608,
+            "esperado": 17.0,
+            "desvio": 3.0
+          },
+          {
+            "faixa": "11-20",
+            "observado": 17,
+            "percentual_bolas": 16.667,
+            "esperado": 17.0,
+            "desvio": 0.0
+          },
+          {
+            "faixa": "21-30",
+            "observado": 12,
+            "percentual_bolas": 11.765,
+            "esperado": 17.0,
+            "desvio": -5.0
+          },
+          {
+            "faixa": "31-40",
+            "observado": 23,
+            "percentual_bolas": 22.549,
+            "esperado": 17.0,
+            "desvio": 6.0
+          },
+          {
+            "faixa": "41-50",
+            "observado": 14,
+            "percentual_bolas": 13.725,
+            "esperado": 17.0,
+            "desvio": -3.0
+          },
+          {
+            "faixa": "51-60",
+            "observado": 16,
+            "percentual_bolas": 15.686,
+            "esperado": 17.0,
+            "desvio": -1.0
+          }
+        ],
+        "profiles": [
+          {
+            "perfil": "2-2-1-1-0-0",
+            "observado": 5,
+            "percentual_observado": 29.412,
+            "probabilidade_teorica_pct": 36.4035,
+            "esperado": 6.19
+          },
+          {
+            "perfil": "2-1-1-1-1-0",
+            "observado": 6,
+            "percentual_observado": 35.294,
+            "probabilidade_teorica_pct": 26.9656,
+            "esperado": 4.58
+          },
+          {
+            "perfil": "3-1-1-1-0-0",
+            "observado": 1,
+            "percentual_observado": 5.882,
+            "probabilidade_teorica_pct": 14.3816,
+            "esperado": 2.44
+          },
+          {
+            "perfil": "3-2-1-0-0-0",
+            "observado": 4,
+            "percentual_observado": 23.529,
+            "probabilidade_teorica_pct": 12.9435,
+            "esperado": 2.2
+          },
+          {
+            "perfil": "2-2-2-0-0-0",
+            "observado": 1,
+            "percentual_observado": 5.882,
+            "probabilidade_teorica_pct": 3.6404,
+            "esperado": 0.62
+          },
+          {
+            "perfil": "4-1-1-0-0-0",
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 2.5168,
+            "esperado": 0.43
+          },
+          {
+            "perfil": "1-1-1-1-1-1",
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 1.9974,
+            "esperado": 0.34
+          },
+          {
+            "perfil": "4-2-0-0-0-0",
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.5663,
+            "esperado": 0.1
+          },
+          {
+            "perfil": "3-3-0-0-0-0",
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.4314,
+            "esperado": 0.07
+          },
+          {
+            "perfil": "5-1-0-0-0-0",
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.151,
+            "esperado": 0.03
+          },
+          {
+            "perfil": "6-0-0-0-0-0",
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.0025,
+            "esperado": 0.0
+          }
+        ],
+        "low_mid_high": {
+          "01-20": 37,
+          "21-40": 35,
+          "41-60": 30,
+          "esperado_por_terco": 34.0
+        }
+      },
+      "sums": {
+        "n_concursos": 17,
+        "min": 103,
+        "max": 231,
+        "mean": 176.294,
+        "median": 173.0,
+        "mode": 103,
+        "mode_count": 1,
+        "std": 41.155,
+        "q1": 166.0,
+        "q3": 208.0,
+        "skewness": -0.4277,
+        "excess_kurtosis": -0.6611,
+        "theoretical_mean": 183.0,
+        "theoretical_std": 40.5832,
+        "theoretical_variance": 1647.0,
+        "ks_test_vs_exact_combinatorial": {
+          "d_statistic": 0.1996,
+          "p_value_asymptotic_conservative": 0.449518
+        }
+      },
+      "sequences": {
+        "mean_consecutive_pairs_observed": 0.4706,
+        "mean_consecutive_pairs_theoretical": 0.5,
+        "draws_with_at_least_one_consecutive_pair": 7,
+        "draws_with_at_least_one_consecutive_pair_pct": 41.176,
+        "draws_with_triple_or_more_consecutive": 0,
+        "mean_internal_gap": 8.8,
+        "median_internal_gap": 7.0,
+        "max_internal_gap": 36,
+        "distribution": [
+          {
+            "pares_consecutivos": 0,
+            "observado": 10,
+            "percentual_observado": 58.824,
+            "probabilidade_teorica_pct": 57.9054,
+            "esperado": 9.84
+          },
+          {
+            "pares_consecutivos": 1,
+            "observado": 6,
+            "percentual_observado": 35.294,
+            "probabilidade_teorica_pct": 34.7432,
+            "esperado": 5.91
+          },
+          {
+            "pares_consecutivos": 2,
+            "observado": 1,
+            "percentual_observado": 5.882,
+            "probabilidade_teorica_pct": 6.8124,
+            "esperado": 1.16
+          },
+          {
+            "pares_consecutivos": 3,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.524,
+            "esperado": 0.09
+          },
+          {
+            "pares_consecutivos": 4,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.0148,
+            "esperado": 0.0
+          },
+          {
+            "pares_consecutivos": 5,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.0001,
+            "esperado": 0.0
+          }
+        ]
+      },
+      "repetitions_between_editions": {
+        "n_pares_consecutivos": 16,
+        "mean_overlap_consecutive": 0.5,
+        "mean_overlap_theoretical": 0.6,
+        "distribution": [
+          {
+            "repetidas": 0,
+            "observado": 8,
+            "percentual_observado": 50.0,
+            "probabilidade_teorica_pct": 51.5884,
+            "esperado": 8.25
+          },
+          {
+            "repetidas": 1,
+            "observado": 8,
+            "percentual_observado": 50.0,
+            "probabilidade_teorica_pct": 37.9017,
+            "esperado": 6.06
+          },
+          {
+            "repetidas": 2,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 9.4754,
+            "esperado": 1.52
+          },
+          {
+            "repetidas": 3,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.9909,
+            "esperado": 0.16
+          },
+          {
+            "repetidas": 4,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.0429,
+            "esperado": 0.01
+          },
+          {
+            "repetidas": 5,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.0006,
+            "esperado": 0.0
+          },
+          {
+            "repetidas": 6,
+            "observado": 0,
+            "percentual_observado": 0.0,
+            "probabilidade_teorica_pct": 0.0,
+            "esperado": 0.0
+          }
+        ],
+        "lags": {
+          "lag_1": {
+            "media_observada": 0.5,
+            "media_teorica": 0.6,
+            "maximo": 1
+          },
+          "lag_2": {
+            "media_observada": 0.5333,
+            "media_teorica": 0.6,
+            "maximo": 2
+          },
+          "lag_3": {
+            "media_observada": 0.5714,
+            "media_teorica": 0.6,
+            "maximo": 2
+          },
+          "lag_5": {
+            "media_observada": 0.5,
+            "media_teorica": 0.6,
+            "maximo": 2
+          },
+          "lag_10": {
+            "media_observada": 0.4286,
+            "media_teorica": 0.6,
+            "maximo": 2
+          }
+        },
+        "combinacoes_identicas_na_historia": [],
+        "pares_de_concursos_com_5_dezenas_em_comum": 0
+      },
+      "repeated_pairs_ge_2": [
+        {
+          "dupla": [
+            10,
+            34
+          ],
+          "ocorrencias": 3
+        },
+        {
+          "dupla": [
+            32,
+            33
+          ],
+          "ocorrencias": 3
+        },
+        {
+          "dupla": [
+            10,
+            58
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            40,
+            58
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            10,
+            37
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            34,
+            37
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            33,
+            41
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            5,
+            11
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            5,
+            10
+          ],
+          "ocorrencias": 2
+        },
+        {
+          "dupla": [
+            12,
+            33
+          ],
+          "ocorrencias": 2
+        }
+      ],
+      "repeated_triples_ge_2": [
+        {
+          "trinca": [
+            10,
+            34,
+            37
+          ],
+          "ocorrencias": 2
+        }
+      ],
+      "uniformity_test": {
+        "expected_per_ball": 1.7,
+        "naive_chi2": 45.0588,
+        "adjusted_chi2": 49.2309,
+        "correction_factor": 1.092593,
+        "df": 59,
+        "p_value": 0.813821,
+        "is_uniform_at_05": true
+      },
+      "comparison_vs_regular": {
+        "soma_media_virada": 176.29,
+        "soma_media_regular": 183.11,
+        "soma_mannwhitney_u": 24417.0,
+        "soma_mannwhitney_p": 0.628595,
+        "pares_medio_virada": 3.0,
+        "pares_medio_regular": 3.015,
+        "pares_mannwhitney_u": 26661.5,
+        "pares_mannwhitney_p": 0.896545,
+        "dezenas_com_diferenca_fisher_bruto_05": 2,
+        "dezenas_com_diferenca_fisher_fdr_05": 0,
+        "menor_q_valor_fdr_dezenas": 1.0
+      }
+    }
+  }
+}
