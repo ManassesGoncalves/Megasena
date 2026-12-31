@@ -10,11 +10,13 @@ import {
   Grid3X3,
   History,
   Info,
+  Menu,
   RefreshCw,
   ShieldAlert,
   Sparkles,
   TrendingUp,
   Upload,
+  X,
 } from 'lucide-react';
 import { api, readCachedApi, readCachedApiUpdatedAt } from './api';
 import { Ball } from './components/Ball';
@@ -33,6 +35,7 @@ import type {
 type TabKey =
   | 'overview'
   | 'user-games'
+  | 'about'
   | 'frequencies'
   | 'distributions'
   | 'heatmap'
@@ -62,6 +65,7 @@ const fmtBRL = (v: number) =>
 const NAV_ITEMS: Array<{ key: TabKey; label: string; icon: typeof BarChart3; virada?: boolean }> = [
   { key: 'overview', label: 'Visão Geral', icon: Activity },
   { key: 'user-games', label: 'Meus Jogos', icon: Upload },
+  { key: 'about', label: 'Sobre', icon: Info },
   { key: 'frequencies', label: 'Frequências & Atrasos', icon: BarChart3 },
   { key: 'distributions', label: 'Padrões & Somas', icon: TrendingUp },
   { key: 'heatmap', label: 'Coocorrência & Clusters', icon: Grid3X3 },
@@ -71,8 +75,12 @@ const NAV_ITEMS: Array<{ key: TabKey; label: string; icon: typeof BarChart3; vir
   { key: 'history', label: 'Histórico & Relatórios', icon: History },
 ];
 
+const PROJECT_VERSION = '1.0.0';
+const PROJECT_COMMIT = '62f7a35';
+
 export default function App() {
   const [tab, setTab] = useState<TabKey>('overview');
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [overview, setOverview] = useState<OverviewData | null>(() => readCachedApi<OverviewData>('/api/overview'));
   const [stats, setStats] = useState<FullStatsData | null>(() => readCachedApi<FullStatsData>('/api/stats/full'));
   const [cooc, setCooc] = useState<CooccurrenceData | null>(null);
@@ -152,6 +160,15 @@ export default function App() {
   useEffect(() => {
     void loadAll();
   }, []);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [mobileMenuOpen]);
 
   useEffect(() => {
     if (tab === 'heatmap' && !cooc) {
@@ -372,13 +389,41 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <aside className="sidebar">
+      <button
+        type="button"
+        className="mobile-menu-trigger"
+        aria-label="Abrir menu"
+        aria-expanded={mobileMenuOpen}
+        onClick={() => setMobileMenuOpen(true)}
+      >
+        <Menu size={20} />
+        <span>Mega Analytics</span>
+      </button>
+
+      {mobileMenuOpen && (
+        <button
+          type="button"
+          className="mobile-menu-overlay"
+          aria-label="Fechar menu"
+          onClick={() => setMobileMenuOpen(false)}
+        />
+      )}
+
+      <aside className={`sidebar ${mobileMenuOpen ? 'mobile-open' : ''}`}>
         <div className="brand">
           <div className="brand-mark">M</div>
           <div>
             <div className="brand-title">Mega Analytics</div>
             <div className="brand-sub">Inteligência Estatística</div>
           </div>
+          <button
+            type="button"
+            className="mobile-menu-close"
+            aria-label="Fechar menu"
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            <X size={20} />
+          </button>
         </div>
 
         <nav className="nav-list">
@@ -386,7 +431,10 @@ export default function App() {
             <button
               key={key}
               className={`nav-btn ${tab === key ? 'active' : ''} ${virada ? 'virada' : ''}`}
-              onClick={() => setTab(key)}
+              onClick={() => {
+                setTab(key);
+                setMobileMenuOpen(false);
+              }}
             >
               <Icon size={16} />
               <span>{label}</span>
@@ -543,6 +591,71 @@ export default function App() {
                         ))}
                       </tbody>
                     </table>
+                  </div>
+                </div>
+              </>
+            )}
+
+            {/* ABOUT */}
+            {tab === 'about' && (
+              <>
+                <div className="topbar">
+                  <div>
+                    <h1 className="page-title">Sobre o Mega Analytics</h1>
+                    <p className="page-sub">Informações sobre a aplicação, tecnologias utilizadas e versão.</p>
+                  </div>
+                </div>
+
+                <div className="grid-2 about-grid">
+                  <div className="card about-card">
+                    <div className="brand-mark about-brand-mark">M</div>
+                    <h2 className="card-title">Mega Analytics</h2>
+                    <p className="card-sub">
+                      Aplicação desenvolvida por <strong>Manassés Gonçalves</strong>, com foco em inteligência
+                      estatística e probabilística da Mega-Sena e Mega da Virada.
+                    </p>
+                  </div>
+
+                  <div className="card">
+                    <h2 className="card-title">Versão do Projeto</h2>
+                    <div className="about-version">
+                      <span className="badge ok">v{PROJECT_VERSION}</span>
+                      <span className="mono">Commit base: {PROJECT_COMMIT}</span>
+                    </div>
+                    <p className="card-sub">
+                      Número do commit corresponde à versão-base utilizada nesta entrega.
+                    </p>
+                  </div>
+
+                  <div className="card">
+                    <h2 className="card-title">Frontend</h2>
+                    <ul className="about-list">
+                      <li>React 18 e TypeScript</li>
+                      <li>Vite</li>
+                      <li>Lucide React</li>
+                      <li>Plotly</li>
+                      <li>CSS responsivo</li>
+                    </ul>
+                  </div>
+
+                  <div className="card">
+                    <h2 className="card-title">Backend e Dados</h2>
+                    <ul className="about-list">
+                      <li>Python e FastAPI</li>
+                      <li>SQLite</li>
+                      <li>Pydantic</li>
+                      <li>NumPy, SciPy e scikit-learn</li>
+                      <li>Pandas e Statsmodels</li>
+                      <li>API oficial das Loterias Caixa</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div className="banner info">
+                  <Info size={16} />
+                  <div>
+                    Os dados históricos são apresentados para fins estatísticos e educacionais.
+                    Resultados passados não aumentam as probabilidades futuras.
                   </div>
                 </div>
               </>
