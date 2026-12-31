@@ -14,6 +14,7 @@ import {
   ShieldAlert,
   Sparkles,
   TrendingUp,
+  Upload,
 } from 'lucide-react';
 import { api } from './api';
 import { Ball } from './components/Ball';
@@ -31,6 +32,7 @@ import type {
 
 type TabKey =
   | 'overview'
+  | 'user-games'
   | 'frequencies'
   | 'distributions'
   | 'heatmap'
@@ -38,6 +40,13 @@ type TabKey =
   | 'montecarlo'
   | 'generator'
   | 'history';
+
+interface ImportedGame {
+  id: number;
+  numbers: number[];
+  uploadDate: string;
+  sourceLine: number;
+}
 
 const fmt = (v: number | null | undefined, d = 2) =>
   v === null || v === undefined
@@ -52,6 +61,7 @@ const fmtBRL = (v: number) =>
 
 const NAV_ITEMS: Array<{ key: TabKey; label: string; icon: typeof BarChart3; virada?: boolean }> = [
   { key: 'overview', label: 'Visão Geral', icon: Activity },
+  { key: 'user-games', label: 'Meus Jogos', icon: Upload },
   { key: 'frequencies', label: 'Frequências & Atrasos', icon: BarChart3 },
   { key: 'distributions', label: 'Padrões & Somas', icon: TrendingUp },
   { key: 'heatmap', label: 'Coocorrência & Clusters', icon: Grid3X3 },
@@ -72,6 +82,16 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [syncing, setSyncing] = useState(false);
   const [syncMsg, setSyncMsg] = useState<string | null>(null);
+  const [importedGames, setImportedGames] = useState<ImportedGame[]>(() => {
+    try {
+      const saved = localStorage.getItem('mega-analytics-imported-games');
+      return saved ? (JSON.parse(saved) as ImportedGame[]) : [];
+    } catch {
+      return [];
+    }
+  });
+  const [importMessage, setImportMessage] = useState<string | null>(null);
+  const [importError, setImportError] = useState<string | null>(null);
 
   // Frequencies window selector
   const [freqWindow, setFreqWindow] = useState<'all' | '500' | '200' | '100' | '50'>('all');
@@ -227,6 +247,97 @@ export default function App() {
     a.click();
     URL.revokeObjectURL(url);
   }
+
+  function parseGamesCsv(text: string): ImportedGame[] {
+    const uploadDate = new Date().toISOString();
+    const lines = text.replace(/^\ufeff/, '').split(/\r?\n/);
+    const games: ImportedGame[] = [];
+
+    lines.forEach((rawLine, index) => {
+      const line = rawLine
+        .replace(/^\s*-\s*\[[^\]]*\]\s*[^\r\n]*?[?]\s*/u, '')
+        .replace(/^\s*-\s*\[[^\]]*\]\s*/u, '')
+        .trim();
+      if (!line) return;
+
+      const delimiter = line.includes(';') ? ';' : line.includes(',') ? ',' : '\t';
+      const fields = line.split(delimiter).map((field) => field.trim());
+      const first = fields[0].toLowerCase();
+      if (['jogo', 'game', 'id', 'numero', 'números', 'numeros'].includes(first)) return;
+
+      let numberFields = fields;
+      if (/^\d{4}-\d{2}-\d{2}/.test(fields[0]) && fields.length > 1) {
+        numberFields = fields.slice(1);
+      } else if (/^\d{4}-\d{2}-\d{2}/.test(fields[1] ?? '') && fields.length > 2) {
+        numberFields = fields.slice(2);
+      } else if (fields.length > 6 && !/^\d+$/.test(fields[0])) {
+        numberFields = fields.slice(1);
+      }
+
+      const numbers = numberFields
+        .map((field) => field.replace(/[^\d]/g, ''))
+        .filter((field) => field !== '')
+        .map(Number);
+      if (numbers.length === 0) return;
+
+      games.push({
+        id: games.length + 1,
+        numbers,
+        uploadDate,
+        sourceLine: index + 1,
+      });
+    });
+
+    return games;
+  }
+
+  function handleCsvUpload(event: React.ChangeEvent<HTMLInputElement>) {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+
+    setImportMessage(null);
+    setImportError(null);
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = parseGamesCsv(String(reader.result ?? ''));
+        const invalid = parsed.filter(
+          (game) => game.numbers.length !== 6 || game.numbers.some((number) => number < 1 || number > 60),
+        );
+        if (parsed.length === 0) {
+          setImportError('Nenhum jogo válido foi encontrado no arquivo CSV.');
+          return;
+        }
+
+        setImportedGames(parsed);
+        localStorage.setItem('mega-analytics-imported-games', JSON.stringify(parsed));
+        setImportMessage(
+          `${parsed.length} jogo${parsed.length === 1 ? '' : 's'} importado${parsed.length === 1 ? '' : 's'}${
+            invalid.length > 0 ? `; ${invalid.length} com quantidade/faixa de dezenas inválida` : ''
+          }.`,
+        );
+      } catch {
+        setImportError('Não foi possível ler o arquivo CSV.');
+      }
+    };
+    reader.onerror = () => setImportError('Não foi possível ler o arquivo CSV.');
+    reader.readAsText(file, 'UTF-8');
+  }
+
+  const latestOfficialContest = overview && overview.recent_contests.length > 0
+    ? overview.recent_contests.reduce((latest, contest) => (contest.numero > latest.numero ? contest : latest))
+    : null;
+  const latestOfficialNumbers = latestOfficialContest?.dezenas ?? [];
+  const validImportedGames = importedGames.filter(
+    (game) => game.numbers.length === 6 && game.numbers.every((number) => number >= 1 && number <= 60),
+  );
+  const invalidImportedGames = importedGames.filter(
+    (game) => game.numbers.length !== 6 || game.numbers.some((number) => number < 1 || number > 60),
+  );
+  const exactMatches = validImportedGames.filter(
+    (game) => game.numbers.length === latestOfficialNumbers.length && game.numbers.every((number, index) => number === latestOfficialNumbers[index]),
+  );
 
   const freqSeries = useMemo(() => {
     if (!stats) return null;
@@ -401,6 +512,171 @@ export default function App() {
                       </tbody>
                     </table>
                   </div>
+                </div>
+              </>
+            )}
+
+            {/* USER GAMES */}
+            {tab === 'user-games' && (
+              <>
+                <div className="topbar">
+                  <div>
+                    <h1 className="page-title">Meus Jogos</h1>
+                    <p className="page-sub">Importe seus jogos em CSV e compare com o último concurso recebido pela API oficial.</p>
+                  </div>
+                  <label className="btn primary upload-btn">
+                    <Upload size={15} />
+                    Importar CSV
+                    <input type="file" accept=".csv,text/csv" onChange={handleCsvUpload} />
+                  </label>
+                </div>
+
+                {importError && (
+                  <div className="banner error">
+                    <ShieldAlert size={18} />
+                    <div>{importError}</div>
+                  </div>
+                )}
+                {importMessage && (
+                  <div className="banner info">
+                    <CheckCircle2 size={16} />
+                    <div>{importMessage}</div>
+                  </div>
+                )}
+
+                <div className="kpi-grid">
+                  <div className="kpi-card">
+                    <div className="kpi-label">Concurso Oficial</div>
+                    <div className="kpi-value">#{latestOfficialContest ? fmtInt(latestOfficialContest.numero) : '-'}</div>
+                    <div className="kpi-foot">
+                      {latestOfficialContest?.data_apuracao ?? 'Último concurso disponível'}
+                    </div>
+                  </div>
+                  <div className="kpi-card">
+                    <div className="kpi-label">Quantidade de Jogos</div>
+                    <div className="kpi-value">{fmtInt(importedGames.length)}</div>
+                    <div className="kpi-foot">{validImportedGames.length} válidos · {invalidImportedGames.length} com divergência</div>
+                  </div>
+                  <div className={`kpi-card ${invalidImportedGames.length > 0 ? 'kpi-warning' : ''}`}>
+                    <div className="kpi-label">Dezenas dos Jogos</div>
+                    <div className="kpi-value">{invalidImportedGames.length === 0 ? 'Todas com 6' : `${invalidImportedGames.length} divergente${invalidImportedGames.length === 1 ? '' : 's'}`}</div>
+                    <div className="kpi-foot">
+                      {invalidImportedGames.length === 0
+                        ? 'Nenhuma quantidade de dezenas diferente'
+                        : invalidImportedGames.map((game) => `Jogo ${game.id} (${game.numbers.length})`).join(' · ')}
+                    </div>
+                  </div>
+                </div>
+
+                <div className="grid-2">
+                  <div className="card user-result-card">
+                    <div className="card-header">
+                      <div>
+                        <h2 className="card-title">Última Dezena Recebida pela API</h2>
+                        <p className="card-sub">Resultado oficial do concurso #{latestOfficialContest ? fmtInt(latestOfficialContest.numero) : '-'}</p>
+                      </div>
+                      {latestOfficialContest && (
+                        <span className="badge ok">{latestOfficialContest.data_apuracao}</span>
+                      )}
+                    </div>
+                    {latestOfficialNumbers.length > 0 ? (
+                      <div className="balls-row large-balls">
+                        {latestOfficialNumbers.map((number) => <Ball key={number} n={number} />)}
+                      </div>
+                    ) : (
+                      <div className="kpi-foot">Nenhum resultado recebido pela API.</div>
+                    )}
+                  </div>
+
+                  <div className={`card user-result-card ${exactMatches.length > 0 ? 'exact-match-card' : ''}`}>
+                    <div className="card-header">
+                      <div>
+                        <h2 className="card-title">Resultado Exato do CSV</h2>
+                        <p className="card-sub">
+                          Jogos que possuem exatamente a mesma sequência recebida pela API
+                        </p>
+                      </div>
+                      <span className={`badge ${exactMatches.length > 0 ? 'ok' : 'muted'}`}>
+                        {exactMatches.length} encontrado{exactMatches.length === 1 ? '' : 's'}
+                      </span>
+                    </div>
+                    {exactMatches.length > 0 ? (
+                      exactMatches.map((game) => (
+                        <div className="exact-match-row" key={game.id}>
+                          <strong>Jogo {game.id}</strong>
+                          <div className="balls-row">
+                            {game.numbers.map((number) => <Ball key={number} n={number} />)}
+                          </div>
+                        </div>
+                      ))
+                    ) : (
+                      <div className="kpi-foot">Nenhuma sequência exata encontrada nos jogos importados.</div>
+                    )}
+                  </div>
+                </div>
+
+                <div className="card">
+                  <div className="card-header">
+                    <div>
+                      <h2 className="card-title">Jogos Importados</h2>
+                      <p className="card-sub">Lista dos jogos do CSV com a quantidade de acertos no último concurso oficial.</p>
+                    </div>
+                  </div>
+                  {importedGames.length > 0 ? (
+                    <div className="table-wrap">
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>#</th>
+                            <th>Data do Upload</th>
+                            <th>Números do CSV</th>
+                            <th>Acertos</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {[...importedGames]
+                            .sort((a, b) => {
+                              const hitsA = a.numbers.filter((number) => latestOfficialNumbers.includes(number)).length;
+                              const hitsB = b.numbers.filter((number) => latestOfficialNumbers.includes(number)).length;
+                              return hitsB - hitsA;
+                            })
+                            .map((game) => {
+                              const hits = game.numbers.filter((number) => latestOfficialNumbers.includes(number)).length;
+                              const invalid = game.numbers.length !== 6 || game.numbers.some((number) => number < 1 || number > 60);
+                              return (
+                                <tr key={game.id} className={invalid ? 'invalid-row' : ''}>
+                                  <td className="mono">{game.id}</td>
+                                  <td className="mono">{new Date(game.uploadDate).toLocaleString('pt-BR')}</td>
+                                  <td>
+                                    <div className="balls-row">
+                                      {game.numbers.map((number, index) => (
+                                        <Ball
+                                          key={`${game.id}-${index}-${number}`}
+                                          n={number}
+                                          size="sm"
+                                          variant={latestOfficialNumbers.includes(number) ? 'default' : 'neutral'}
+                                        />
+                                      ))}
+                                    </div>
+                                  </td>
+                                  <td>
+                                    <span className={`badge ${hits >= 4 ? 'ok' : hits > 0 ? 'gold' : 'muted'}`}>
+                                      {hits} acerto{hits === 1 ? '' : 's'}
+                                    </span>
+                                  </td>
+                                </tr>
+                              );
+                            })}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : (
+                    <div className="empty-state">
+                      <Upload size={28} />
+                      <strong>Nenhum CSV importado</strong>
+                      <span>Selecione um arquivo CSV com seis dezenas por jogo.</span>
+                    </div>
+                  )}
                 </div>
               </>
             )}

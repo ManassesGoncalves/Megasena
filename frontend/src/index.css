@@ -458,6 +458,67 @@ tr:hover td {
   color: #6ee7b7;
 }
 
+.upload-btn {
+  cursor: pointer;
+}
+
+.upload-btn input {
+  display: none;
+}
+
+.kpi-warning {
+  border-color: rgba(248, 113, 113, 0.45);
+  background: rgba(248, 113, 113, 0.07);
+}
+
+.kpi-warning .kpi-value,
+.kpi-warning .kpi-foot {
+  color: #fecaca;
+}
+
+.user-result-card {
+  min-height: 150px;
+}
+
+.large-balls .ball {
+  width: 42px;
+  height: 42px;
+  font-size: 15px;
+}
+
+.exact-match-card {
+  border-color: rgba(16, 185, 129, 0.45);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), var(--bg-card));
+}
+
+.exact-match-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+}
+
+.invalid-row td {
+  background: var(--red-soft);
+}
+
+.empty-state {
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+}
+
+.empty-state strong {
+  color: var(--text);
+}
+
 /* Forms */
 .form-grid {
   display: grid;
