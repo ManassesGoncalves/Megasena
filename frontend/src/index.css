@@ -31,6 +31,7 @@ html, body {
   color: var(--text);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 .app-shell {
@@ -141,6 +142,7 @@ html, body {
   padding: 24px 28px 48px;
   max-width: 1480px;
   width: 100%;
+  min-width: 0;
 }
 
 .topbar {
@@ -259,6 +261,7 @@ html, body {
   border-radius: var(--radius);
   padding: 18px 20px;
   margin-bottom: 16px;
+  min-width: 0;
 }
 
 .card-header {
@@ -499,6 +502,10 @@ tr:hover td {
   border-top: 1px solid var(--border);
 }
 
+.exact-match-row .balls-row {
+  min-width: 0;
+}
+
 .invalid-row td {
   background: var(--red-soft);
 }
@@ -617,18 +624,146 @@ tr:hover td {
     height: auto;
     border-right: none;
     border-bottom: 1px solid var(--border);
+    padding: 14px 12px;
   }
   .nav-list {
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    padding-bottom: 4px;
   }
   .nav-btn {
     width: auto;
+    flex: 0 0 auto;
+  }
+  .sidebar-footer {
+    display: none;
   }
   .main {
     padding: 16px;
   }
   .picker-grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .topbar {
+    align-items: stretch;
+  }
+  .actions-row,
+  .btn-group {
+    max-width: 100%;
+  }
+  .card {
+    padding: 16px;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+  .table-wrap {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 14px 12px 32px;
+  }
+  .brand {
+    padding-bottom: 10px;
+  }
+  .brand-sub {
+    display: none;
+  }
+  .nav-btn {
+    padding: 9px 11px;
+  }
+  .topbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .topbar .actions-row,
+  .topbar .btn,
+  .topbar .upload-btn,
+  .topbar .btn-group {
+    width: 100%;
+  }
+  .topbar .btn,
+  .topbar .upload-btn {
+    min-height: 42px;
+  }
+  .topbar .btn-group {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .page-title {
+    font-size: 21px;
+  }
+  .page-sub {
+    font-size: 12.5px;
+  }
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+  .kpi-card {
+    padding: 14px 16px;
+  }
+  .kpi-value {
+    font-size: 22px;
+  }
+  .card {
+    padding: 14px;
+  }
+  .card-header {
+    align-items: flex-start;
+  }
+  .card-header > * {
+    min-width: 0;
+  }
+  .large-balls .ball {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+  }
+  .exact-match-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .picker-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .table-wrap table {
+    min-width: 620px;
+  }
+  .empty-state {
+    min-height: 140px;
+    padding: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .main {
+    padding-inline: 8px;
+  }
+  .sidebar {
+    padding-inline: 8px;
+  }
+  .nav-btn span {
+    font-size: 12px;
+  }
+  .kpi-value {
+    font-size: 20px;
+  }
+  .picker-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .ball {
+    width: 28px;
+    height: 28px;
   }
 }
